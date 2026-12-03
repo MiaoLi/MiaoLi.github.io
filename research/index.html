@@ -62,6 +62,7 @@
      <li><a href="/applications/" class="page-link">Applications</a>
     
     </li>
+    <li><a href="/zh/research/" class="page-link" style="font-weight:600;">中文</a></li>
     
     </ul>
 
@@ -120,15 +121,14 @@
 
 <!-- Recent research overview: original technical sections and figures are preserved below -->
 <h2 id="current-research"><strong>Current Research (2025–2026)</strong></h2>
-<p style="text-align:justify;">Our long-term goal is to understand and build dexterous robot manipulation, connecting physical contact, multimodal perception, learning, and intelligent task execution. Current efforts address three linked scientific questions:</p>
+<p style="text-align:justify;">Our current research is organized around four connected directions, all aimed at enabling robots to act reliably in the physical world:</p>
 <ul>
-<li><strong>Grasp reliably — robust grasping and contact adaptation.</strong> Grasp stability, visuo-tactile feedback, compliant and soft robotic hands, uncertain object properties, and grasp adaptation to new objects.</li>
-<li><strong>Manipulate skillfully — contact-rich manipulation and embodied learning.</strong> Human demonstrations, tactile data collection, VLA policies, geometry-aware skill selection, closed-loop fine manipulation, bimanual interaction and efficient policy adaptation. Recent work includes <a href="https://doi.org/10.1609/aaai.v40i18.38539">RGMP (AAAI 2026)</a>, <a href="https://doi.org/10.1360/SST-2025-0329">DexSo-UMI</a>, and <a href="https://arxiv.org/abs/2609.07581">ICI-VLA</a>.</li>
-<li><strong>Work together — multi-robot coordination and embodied systems.</strong> Cooperative manipulation, human-robot collaboration, task-level reasoning and coordinated operation of robot platforms for complex practical tasks.</li>
+<li><strong>Dexterous Manipulation:</strong> robust grasping, contact adaptation, tactile feedback and compliant control.</li>
+<li><strong><a href="#hand-design">Hand Design:</a></strong> soft / underactuated hands, tactile-integrated morphology and task-oriented mechanical intelligence.</li>
+<li><strong><a href="#vla-research">VLA & Embodied Learning:</a></strong> multimodal policies, geometric priors, in-context imitation and safe / robust robot foundation models.</li>
+<li><strong><a href="#composite-layup">Robotic Manufacturing:</a></strong> dual-arm composite layup, inspection, in-situ repair and data-driven manufacturing intelligence.</li>
 </ul>
-
-<div class="lasm-vision" style="max-width:720px;margin:22px auto 30px;padding:18px 18px 22px;background:linear-gradient(135deg,#fbfdff,#f3f9fc 55%,#fff9f3);border:1px solid #e5edf2;border-radius:22px;box-shadow:0 12px 32px rgba(42,86,116,.10);">
-  <style>
+<style>
     .lasm-map{position:relative;display:grid;grid-template-columns:1fr 150px 1fr;grid-template-rows:auto 105px;gap:14px;align-items:center;}
     .lasm-scene{position:relative;margin:0;overflow:hidden;border-radius:18px;background:#fff;border:1px solid #e6edf1;box-shadow:0 8px 20px rgba(44,83,109,.10);}
     .lasm-scene img{width:100%;height:180px;display:block;object-fit:cover;}
@@ -360,6 +360,9 @@
 </div>
 
 <hr style="clear:both;" />
+<details class="research-archive" style="margin-top:26px;">
+<summary style="cursor:pointer;font-size:22px;font-weight:600;padding:10px 0;border-top:1px solid #ddd;">Earlier Research & Technical Archive</summary>
+<div style="padding-top:12px;">
 <h2 id="grasp-planning"><strong>Grasp Planning</strong></h2>
 
 <p style="text-align:justify;"> Choosing an optimal grasp for a given object is one of the core problems in robotic grasping. The optimality is constrained by the hand kinematics, task at hand and the object properties (shape, dynamics, friction, etc.). In this research, we study how the hand kinematics, object shape and task requirements influence the grasp planning process. This part includes traditional model-based planning as well as learning-based approaches.</p>
@@ -702,7 +705,10 @@ performance in new scenarios.
 <p><br /></p>
 
 </div>
-  </article>
+  
+</div>
+</details>
+</article>
 
 </div>
 
