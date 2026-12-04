@@ -20,6 +20,7 @@
 
 
 
+<style id="site-upgrade-20261204">.academic-jump{clear:both;margin:20px 0 25px;padding:15px 0;border-top:1px solid #ddd;border-bottom:1px solid #ddd}.academic-jump h2{font-size:20px;margin:0 0 9px}.academic-jump p{color:#555;font-size:14px;line-height:1.6}.academic-jump-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 18px}.academic-jump-grid a{display:block;padding:8px 0;border-bottom:1px solid #eee;text-decoration:none;color:#304b50}.academic-jump-grid small{display:block;color:#666;font-size:12px;line-height:1.5}.academic-tools{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 20px;align-items:center}.academic-tools button,.academic-tools a{background:white;color:#34545a;border:1px solid #ccd6d5;border-radius:4px;padding:6px 10px;font:inherit;font-size:13px;cursor:pointer;text-decoration:none}.academic-tools button[aria-pressed=true]{background:#34545a;color:white}.academic-tools input{padding:8px;border:1px solid #ccd6d5;border-radius:4px;min-width:180px;font:inherit}.academic-jump a:hover,.academic-tools a:hover{text-decoration:underline}html{scroll-padding-top:20px}@media(max-width:600px){.academic-jump-grid{grid-template-columns:1fr}.pull-left{float:none!important;max-width:100%;margin:0 auto 16px!important}.academic-tools input{width:100%;box-sizing:border-box}}</style>
 </head>
 
 
@@ -128,6 +129,7 @@
 .position-list{margin:8px 0 6px;padding-left:20px;line-height:1.65;}
 .open-positions p{margin:6px 0;line-height:1.5;}
 </style>
+<section class="academic-jump"><h2>研究主线：灵巧操作与物理智能</h2><p>从机器人的物理交互能力出发，连接机构、感知、学习与真实系统。</p><div class="academic-jump-grid"><a href="/research/#hand-design"><strong>灵巧手与机械智能</strong><small>仿生结构、柔顺机构与触觉集成</small></a><a href="/research/#grasp-planning"><strong>抓取与接触操作</strong><small>抓取规划、自适应与力控制</small></a><a href="/research/#vla-research"><strong>具身学习与 VLA</strong><small>多模态学习、泛化与安全</small></a><a href="/applications/"><strong>物理智能的真实应用</strong><small>人形机器人、医疗、产业与 AI4Science</small></a></div></section>
 <section class="open-positions" aria-label="Open positions">
   <div class="open-positions-head">
     <h2><strong>招聘信息</strong></h2>
@@ -185,7 +187,7 @@
   .news-image{flex-basis:96px;width:96px;height:64px;}
 }
 </style>
-<div class="news-current">
+<div class="academic-tools" id="news-filter" aria-label="News filter"><button type="button" data-news="all" aria-pressed="true">全部</button><button type="button" data-news="paper" aria-pressed="false">论文</button><button type="button" data-news="talk" aria-pressed="false">报告</button><button type="button" data-news="product" aria-pressed="false">产品</button><button type="button" data-news="award" aria-pressed="false">获奖</button><button type="button" data-news="application" aria-pressed="false">应用</button><button type="button" data-news="media" aria-pressed="false">媒体</button></div><div class="news-current">
 <div class="news-row"><div class="news-text"><span class="news-date">2026-11-24<span class="news-tag application">应用</span></span><strong>《长江日报》报道 HandX 产业操作数据采集进展。</strong>截至 11 月 20 日，约 1000 双 HandX 触觉手套已由一线产业工人用于采集手部操作力与动作数据；报道同时介绍了 HandX 成为考泰斯供应商，以及海尔将触觉手套采购纳入计划等进展。<a href="https://news.cjn.cn/whpd/yw_19947/202611/t5362186.htm" target="_blank" rel="noopener noreferrer">查看报道</a>。</div>
   <a class="news-image" href="https://news.cjn.cn/whpd/yw_19947/202611/t5362186.htm" target="_blank" rel="noopener noreferrer"><img class="news-thumb" src="/images/news-handx-industrial-data-20261124.svg" style="object-position:center 70%;" loading="lazy" alt="HandX 产业操作数据采集" /></a>
 </div>
@@ -395,7 +397,7 @@ I started as a founder of a startup based in China-<a href="http://www.cobotsys.
   
 
 <!-- pages-refresh-trigger-after-reset-v2 -->
-</body>
+<script>document.querySelectorAll('#news-filter button').forEach(function(b){b.addEventListener('click',function(){var v=b.dataset.news;document.querySelectorAll('#news-filter button').forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});document.querySelectorAll('.news-row').forEach(function(row){row.hidden=v!=='all'&&!row.querySelector('.news-tag.'+v);row.style.display=row.hidden?'none':''});if(v!=='all')document.querySelectorAll('.news-archive').forEach(function(d){if(d.querySelector('.news-row:not([hidden])'))d.open=true})})});</script></body>
 </html>
 <!-- d.050600.062508.030515.080516 | "Baby, I'm Yours" -->
 
