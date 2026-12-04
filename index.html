@@ -20,6 +20,7 @@
 
 
 
+<style id="site-upgrade-20261204">.academic-jump{clear:both;margin:20px 0 25px;padding:15px 0;border-top:1px solid #ddd;border-bottom:1px solid #ddd}.academic-jump h2{font-size:20px;margin:0 0 9px}.academic-jump p{color:#555;font-size:14px;line-height:1.6}.academic-jump-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 18px}.academic-jump-grid a{display:block;padding:8px 0;border-bottom:1px solid #eee;text-decoration:none;color:#304b50}.academic-jump-grid small{display:block;color:#666;font-size:12px;line-height:1.5}.academic-tools{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 20px;align-items:center}.academic-tools button,.academic-tools a{background:white;color:#34545a;border:1px solid #ccd6d5;border-radius:4px;padding:6px 10px;font:inherit;font-size:13px;cursor:pointer;text-decoration:none}.academic-tools button[aria-pressed=true]{background:#34545a;color:white}.academic-tools input{padding:8px;border:1px solid #ccd6d5;border-radius:4px;min-width:180px;font:inherit}.academic-jump a:hover,.academic-tools a:hover{text-decoration:underline}html{scroll-padding-top:20px}@media(max-width:600px){.academic-jump-grid{grid-template-columns:1fr}.pull-left{float:none!important;max-width:100%;margin:0 auto 16px!important}.academic-tools input{width:100%;box-sizing:border-box}}</style>
 </head>
 
 
@@ -128,6 +129,7 @@
 .position-list{margin:8px 0 6px;padding-left:20px;line-height:1.65;}
 .open-positions p{margin:6px 0;line-height:1.5;}
 </style>
+<section class="academic-jump"><h2>Research focus: Dexterous Manipulation & Physical Intelligence</h2><p>From the physical interface to perception, learning and deployment in real robotic systems.</p><div class="academic-jump-grid"><a href="/research/#hand-design"><strong>Dexterous hands & mechanical intelligence</strong><small>Morphology, compliance and tactile integration</small></a><a href="/research/#grasp-planning"><strong>Grasping & contact-rich manipulation</strong><small>Planning, adaptation and force control</small></a><a href="/research/#vla-research"><strong>Embodied learning & VLA</strong><small>Multimodal policies, generalization and safety</small></a><a href="/applications/"><strong>Physical intelligence in practice</strong><small>Humanoids, healthcare, industry and AI4Science</small></a></div></section>
 <section class="open-positions" aria-label="Open positions">
   <div class="open-positions-head">
     <h2><strong>Open Positions</strong></h2>
@@ -185,7 +187,7 @@ I am teaching several courses for different schools including: Design and Manufa
   .news-image{flex-basis:96px;width:96px;height:64px;}
 }
 </style>
-<div class="news-current">
+<div class="academic-tools" id="news-filter" aria-label="News filter"><button type="button" data-news="all" aria-pressed="true">All</button><button type="button" data-news="paper" aria-pressed="false">Papers</button><button type="button" data-news="talk" aria-pressed="false">Talks</button><button type="button" data-news="product" aria-pressed="false">Products</button><button type="button" data-news="award" aria-pressed="false">Awards</button><button type="button" data-news="application" aria-pressed="false">Applications</button><button type="button" data-news="media" aria-pressed="false">Media</button></div><div class="news-current">
 <div class="news-row"><div class="news-text"><span class="news-date">2026-11-24<span class="news-tag application">APPLICATION</span></span><strong>HandX industrial data collection was featured by Changjiang Daily.</strong> The report described 1,000 pairs of HandX gloves being used by frontline industrial workers to collect hand-operation force and motion data as of 20 November. It also highlighted HandX becoming a supplier to Kautex and Haier putting glove procurement on its agenda. <a href="https://news.cjn.cn/whpd/yw_19947/202611/t5362186.htm" target="_blank" rel="noopener noreferrer">Changjiang Daily report</a>.</div>
   <a class="news-image" href="https://news.cjn.cn/whpd/yw_19947/202611/t5362186.htm" target="_blank" rel="noopener noreferrer" aria-label="Open Changjiang Daily HandX industrial data collection report">
     <img class="news-thumb" src="/images/news-handx-industrial-data-20261124.svg" style="object-position:center 70%;" loading="lazy" alt="Operator wearing red HandX tactile gloves and a head-mounted device for operation data collection; photo by Changjiang Daily" />
@@ -410,7 +412,7 @@ I started as a founder of a startup based in China-<a href="http://www.cobotsys.
   
 
 <!-- pages-refresh-trigger-after-reset-v2 -->
-</body>
+<script>document.querySelectorAll('#news-filter button').forEach(function(b){b.addEventListener('click',function(){var v=b.dataset.news;document.querySelectorAll('#news-filter button').forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});document.querySelectorAll('.news-row').forEach(function(row){row.hidden=v!=='all'&&!row.querySelector('.news-tag.'+v);row.style.display=row.hidden?'none':''});if(v!=='all')document.querySelectorAll('.news-archive').forEach(function(d){if(d.querySelector('.news-row:not([hidden])'))d.open=true})})});</script></body>
 </html>
 <!-- d.050600.062508.030515.080516 | "Baby, I'm Yours" -->
 
