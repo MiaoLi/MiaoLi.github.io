@@ -1,17 +1,18 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
   <head>
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>applications | Dr. Miao Li</title>
-  <meta name="description" content="TODO
-">
+  <title>Applications | Dr. Miao Li</title>
+  <meta name="description" content="Humanoid robotics, tactile data, healthcare, scientific experiments and industrial manufacturing case studies.">
 
   <link rel="stylesheet" href="/css/main.css">
-  <link rel="canonical" href="http://localhost:4000/teaching/">
+  <link rel="canonical" href="https://miaoli.github.io/applications/">
+  <link rel="alternate" hreflang="en" href="https://miaoli.github.io/applications/">
+  <link rel="alternate" hreflang="zh-CN" href="https://miaoli.github.io/zh/applications/">
   <link rel="alternate" type="application/rss+xml" title="Dr. Miao Li" href="http://localhost:4000/feed.xml" />
 <link rel='stylesheet' id='open-sans-css'  href='//fonts.googleapis.com/css?family=Open+Sans%3A300italic%2C400italic%2C600italic%2C300%2C400%2C600&#038;subset=latin%2Clatin-ext&#038;ver=4.2.4' type='text/css' media='all' />
 <link href='http://fonts.googleapis.com/css?family=Titillium+Web:600italic,600,400,400italic' rel='stylesheet' type='text/css'>
@@ -22,6 +23,7 @@
 
 
 <style id="site-upgrade-20261204">.academic-jump{clear:both;margin:20px 0 25px;padding:15px 0;border-top:1px solid #ddd;border-bottom:1px solid #ddd}.academic-jump h2{font-size:20px;margin:0 0 9px}.academic-jump p{color:#555;font-size:14px;line-height:1.6}.academic-jump-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 18px}.academic-jump-grid a{display:block;padding:8px 0;border-bottom:1px solid #eee;text-decoration:none;color:#304b50}.academic-jump-grid small{display:block;color:#666;font-size:12px;line-height:1.5}.academic-tools{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 20px;align-items:center}.academic-tools button,.academic-tools a{background:white;color:#34545a;border:1px solid #ccd6d5;border-radius:4px;padding:6px 10px;font:inherit;font-size:13px;cursor:pointer;text-decoration:none}.academic-tools button[aria-pressed=true]{background:#34545a;color:white}.academic-tools input{padding:8px;border:1px solid #ccd6d5;border-radius:4px;min-width:180px;font:inherit}.academic-jump a:hover,.academic-tools a:hover{text-decoration:underline}html{scroll-padding-top:20px}@media(max-width:600px){.academic-jump-grid{grid-template-columns:1fr}.pull-left{float:none!important;max-width:100%;margin:0 auto 16px!important}.academic-tools input{width:100%;box-sizing:border-box}}</style>
+<style id="ml-project-map">.ml-theme{clear:both;margin:28px 0 16px;border-top:1px solid #d9e2e2;padding-top:14px}.post-content .ml-theme h2{font-size:clamp(21px,4vw,28px);line-height:1.3;margin:0 0 7px}.ml-theme p,.ml-cross{color:#45565a}.ml-cross{clear:both;background:#f5f8f8;padding:9px 12px;border-left:3px solid #739293;margin:12px 0 22px;line-height:1.6}.ml-cross a{text-decoration:underline;text-underline-offset:2px}.ml-figure{margin:16px 0 22px}.ml-figure img{display:block;max-width:100%;width:100%;height:auto;max-height:370px;object-fit:contain}.ml-figure figcaption{margin-top:7px;color:#555;font-size:13px}.ml-archive{margin-top:24px;clear:both}.ml-archive summary{cursor:pointer;font-weight:600;padding:10px 0}.post-content iframe{max-width:100%}.post-content .composite-paper-gallery{grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:12px}.post-content .composite-paper-gallery img{height:auto!important;max-height:220px;object-fit:contain!important}@media(max-width:650px){.post-content .composite-paper-gallery{grid-template-columns:1fr}.post-content .pull-right,.post-content .pull-left{float:none!important;max-width:100%;margin:0 auto 16px!important}}</style>
 </head>
 
 
@@ -115,8 +117,13 @@
 
 
 <!-- Updated practical applications; original examples and media preserved below -->
-<section class="academic-jump"><h2>Explore applications</h2><p>Representative platforms and technology-transfer cases, organized by the role of robotic manipulation.</p><div class="academic-jump-grid"><a href="#tianwen-humanoid"><strong>Humanoid robots</strong><small>Tianwen / Yuanyou platforms</small></a><a href="#handx-tactile"><strong>Tactile data infrastructure</strong><small>Human demonstrations and physical interaction</small></a><a href="#handx-moxibustion"><strong>Healthcare robotics</strong><small>Intelligent moxibustion</small></a><a href="#autonomous-ultrasound"><strong>Medical imaging</strong><small>Autonomous robotic ultrasound</small></a><a href="#robotic-grasping"><strong>Industrial grasping</strong><small>Robust picking and handling</small></a><a href="#compliant-manipulation"><strong>Industrial manipulation</strong><small>Compliant interaction and assembly</small></a></div></section><h2 id="current-industrial-applications">Current Applications and Industry Translation</h2>
-<p style="text-align:justify;">Our applied work follows a simple path: collect richer physical-interaction data, learn robust manipulation skills, and deploy them in real environments. Recent systems span the Tianwen/Yuanyou humanoid platforms, HandX tactile-data infrastructure, and healthcare-oriented robotic systems.</p>
+<nav class="academic-jump" aria-label="Explore applications"><h2>Explore applications</h2><p>Each case shows what the system does and links back to the research behind it.</p><div class="academic-jump-grid"><a href="#platforms"><strong>Humanoid platforms</strong><small>Tianwen / Yuanyou</small></a>
+<a href="#data-infrastructure"><strong>Tactile data</strong><small>HandX human demonstration capture</small></a>
+<a href="#healthcare"><strong>Healthcare</strong><small>Autonomous ultrasound and intelligent moxibustion</small></a>
+<a href="#ai-for-science"><strong>Scientific experiments</strong><small>Robot manipulation for repeatable laboratory tasks</small></a>
+<a href="#industrial-manufacturing"><strong>Industrial manufacturing</strong><small>Composite layup, inspection and repair</small></a>
+<a href="#industrial-archive"><strong>Earlier applications</strong><small>Picking, polishing and machine vision</small></a></div></nav>
+<p id="current-industrial-applications">These case studies distinguish public demonstrations, research directions and product deployments. Follow the research links to see the methods behind each system.</p>
 
 <style>
 .app-photo-grid,
@@ -217,6 +224,7 @@
 }
 </style>
 
+<div class="ml-theme"><h2 id="platforms">Humanoid Platforms</h2><p>Tianwen and Yuanyou are experimental platforms for whole-system validation.</p></div>
 <h2 id="tianwen-humanoid">Tianwen / Yuanyou Humanoid Robots</h2>
 <p style="text-align:justify;">The Tianwen family provides a real platform for studying human–robot interaction, dexterous grasping, tool use and embodied foundation models. Public demonstrations have progressed from handshaking and microphone delivery, to grasping cups and laboratory tools, coffee service, brush calligraphy, and long-horizon autonomous manipulation. These systems connect our academic work in grasping, tactile sensing, VLA models and policy learning to real service environments.</p>
 <div class="tianwen-grid">
@@ -226,6 +234,8 @@
   <figure class="app-photo-card"><img src="https://hbrbapp.hubeidaily.net/0941ea26238a4b49abefe60e3a5b4852.jpg" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='/images/softhand.png'" alt="Yuanyou humanoid robot writing Spring Festival couplets" /><figcaption>Yuanyou writing a Spring Festival couplet — sustained grasping and coordinated tool motion.</figcaption></figure>
 </div>
 
+<p class="ml-cross"><strong>Research behind this case:</strong> <a href="/research/#work-together">human–robot collaboration</a> · <a href="/research/#vla-research">embodied learning</a></p>
+<div class="ml-theme"><h2 id="data-infrastructure">Tactile Data</h2><p>Capture how people manipulate objects, not just how their hands move.</p></div>
 <h2 id="handx-tactile"><a href="https://www.handx.cloud/" target="_blank" rel="noopener noreferrer">HandX Tactile Data Infrastructure</a></h2>
 <p style="text-align:justify;">A central HandX direction is to turn human physical interaction into scalable robot-training data. The latest fabric tactile glove integrates tactile sensing directly into a lightweight wearable form factor so that ordinary human demonstrations can capture not only motion and vision, but also the contact information that is otherwise difficult to recover from video alone. Official HandX product information and public reports describe the following configuration. <a href="https://www.handx.cloud/" target="_blank" rel="noopener noreferrer"><strong>Visit the HandX official website →</strong></a></p>
 <div class="app-specs">
@@ -263,6 +273,8 @@
   </figure>
 </div>
 
+<p class="ml-cross"><strong>Research behind this case:</strong> <a href="/research/#hand-design">tactile and hand design</a> · <a href="/research/#compliant-manipulation">learning from demonstration</a></p>
+<div class="ml-theme"><h2 id="healthcare">Healthcare</h2><p>Two case studies connect perception and robot control to different service and scanning tasks.</p></div>
 <h2 id="handx-moxibustion"><a href="https://www.handx.cloud/" target="_blank" rel="noopener noreferrer">HandX Intelligent Moxibustion Robot</a></h2>
 <p style="text-align:justify;">The moxibustion robot is an example of using embodied intelligence to standardize a contact-adjacent human service task. According to official HandX product information and reports from Optics Valley and Hubei media, the system is available in several embodiments, including a fixed-base robotic arm, a wheeled platform and a humanoid configuration. The engineering workflow combines demonstrations from experienced practitioners with perception and robot control:</p>
 <div class="app-specs">
@@ -283,6 +295,7 @@
   <figure class="app-photo-card"><a href="https://www.handx.cloud/" target="_blank" rel="noopener noreferrer"><img src="https://hbrbapp.hubeidaily.net/b62fffb9500f49f5aff8542c30cc6f60.jpg" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='/images/handx-moxibustion-demo.svg'" alt="Humanoid robot guiding a customer in the moxibustion experience store" /></a><figcaption>Humanoid service robot guiding a customer in the experience-store workflow.</figcaption></figure>
 </div>
 
+<p class="ml-cross"><strong>Related methods:</strong> <a href="/research/#compliant-manipulation">feedback and skill learning</a></p>
 <h2 id="autonomous-ultrasound">Autonomous Robotic Ultrasound</h2>
 <p style="text-align:justify;">
   Autonomous robotic ultrasound has been a long-running research and translation direction in our work: the core question is how a robot can acquire the scanning skills of an experienced sonographer and then adapt them safely across patients. Our research combines <strong>ultrasound image perception</strong>, <strong>probe pose/orientation</strong>, <strong>contact force</strong>, imitation learning and online skill adaptation so that scanning can move from teleoperation toward increasingly autonomous execution.
@@ -299,7 +312,7 @@
 
 <div class="app-photo-grid three">
   <figure class="app-photo-card">
-    <a href="/research/#robotic-ultrasound">
+    <a href="/research/#autonomous-ultrasound">
       <img src="/images/autonomous-ultrasound.png" alt="Autonomous robotic ultrasound research workflow" />
     </a>
     <figcaption><strong>Research framework.</strong> Learning multimodal ultrasound scanning skills from clinical demonstrations for autonomous execution.</figcaption>
@@ -347,36 +360,36 @@
 </p>
 
 <hr style="clear:both;" />
-<h3>Other Application Directions</h3>
-<ul>
-<li><strong>Industrial grasping and manufacturing.</strong> Vision-guided picking, robust grasping, compliant manipulation, machine-vision inspection and robotized composite manufacturing.</li>
-<li><strong>AI for Science.</strong> Embodied manipulation for scientific experiments, especially repeatable wet-lab operations and multimodal scientific-operation data collection.</li>
-<li><strong>Medical and physical-interaction robotics.</strong> Other work includes compliant physical interaction and medical robotic manipulation beyond ultrasound.</li>
-</ul>
-<p style="text-align:justify;">Earlier application demonstrations remain below as an archive of the progression from industrial grasping to today's embodied-intelligence systems.</p>
-<hr style="clear:both;" />
+<p class="ml-cross"><strong>Research behind this case:</strong> <a href="/research/#autonomous-ultrasound">multimodal scanning skills and adaptation</a></p>
+<div class="ml-theme"><h2 id="ai-for-science">Scientific Experiments</h2><p>Research direction: embodied manipulation for repeatable laboratory tasks such as handling containers, transferring samples and loading instruments. Multimodal demonstrations help capture contact and motion for skill learning.</p></div>
+<p class="ml-cross"><strong>Related methods:</strong> <a href="/research/#vla-research">embodied learning</a> · <a href="/research/#compliant-manipulation">contact-rich skills</a></p>
+<div class="ml-theme"><h2 id="industrial-manufacturing">Industrial Manufacturing</h2><p>Composite manufacturing is a research and validation case: two arms coordinate fiber patch placement under temperature constraints, and a separate study connects defect detection to in-situ repair. Earlier industrial examples include vision-guided picking, polishing and inspection.</p></div>
+<figure class="ml-figure"><a href="https://doi.org/10.1016/j.engappai.2024.108518"><img src="https://ars.els-cdn.com/content/image/1-s2.0-S0952197624006766-gr1.jpg" alt="Dual-arm composite patch placement in the research study" loading="lazy" onerror="this.onerror=null;this.src='/images/cfrp-robot-workflow.svg';this.alt='Schematic of the robotic composite workflow';this.closest('figure').querySelector('figcaption').textContent='Schematic of the laboratory composite workflow.'"></a><figcaption>Dual-arm fiber patch placement. Source: Engineering Applications of Artificial Intelligence (2024).</figcaption></figure>
+<p class="ml-cross"><strong>Research behind this case:</strong> <a href="/research/#composite-layup">papers and experimental figures</a> · <a href="/research/#work-together">multi-arm coordination</a></p>
+<h2 id="industrial-archive">Earlier Applications</h2>
+<p>Selected examples of vision-guided grasping, compliant manipulation and machine vision.</p>
 <h2 id="robotic-grasping">Applications of Robust Grasping</h2>
 <ul>
   <li>Grasping for Warehouse Logistics (<a href="https://www.youtube.com/watch?v=_xD-4-KHXzY">YouTube Video</a>)</li>
-      <html>
-      <body>
+      
+      
       <iframe width="400" height="210" src="https://www.youtube.com/embed/_xD-4-KHXzY" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
-      </body>
-      <body>
+      
+      
       <iframe width="400" height="210" src="https://www.youtube.com/embed/l99OtO0Ra9A" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
-      </body>
-      </html>
+      
+      
   <li>Grasping for Retailing Shop (<a href="https://www.youtube.com/watch?v=tXkh7esbtZM">YouTube Video</a>)</li>
-  <html>
-  <body>
+  
+  
   <picture>
   <img src="/images/robot-shop-out.JPG" alt="Robot Retailing Shop">
   <img src="/images/robot-shop.JPG" alt="Robot Retailing Shop">
   <img src="/images/robot-shop-move.GIF" alt="Robot Retailing Shop">
   <img src="/images/robot-small.gif" alt="Robot Retailing Shop">
   </picture>
-  </body>
-  </html>
+  
+  
 
   <!-- <li>Grasping for Palletizing</li> -->
 </ul>
@@ -387,14 +400,14 @@
   <li>Tactile Exploration (<a href="https://www.youtube.com/watch?v=Z-4YTHy1GaI">YouTube Video</a>) and
   Polishing (<a href="https://www.youtube.com/watch?v=dSRBkcEafLo&feature=youtu.be">YouTube Video</a>)
   </li>
-      <html>
-      <body>
+      
+      
       <iframe width="400" height="210" src="https://www.youtube.com/embed/Z-4YTHy1GaI" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
-      </body>
-       <body>
+      
+       
       <iframe width="400" height="210" src="https://www.youtube.com/embed/dSRBkcEafLo" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
-      </body>
-      </html>
+      
+      
   <li>Medical Application</li>
   Most of these applications are still in stealth mode. We will try to release some videos in the future. 
   <!-- <li>Force Sensor</li> -->
@@ -405,23 +418,23 @@
 
 <ul>
   <li>Deep Learning based Food Inspection </li>
-  <html>
-  <body>
+  
+  
   <iframe width="400" height="210" src="https://www.youtube.com/embed/rOCavm1621g" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
-  </body>
-  <body>
+  
+  
   <iframe width="400" height="210" src="https://www.youtube.com/embed/XT_LCJK4pYI" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
-  </body>
+  
 
-  <body>
+  
   <picture>
   <img src="/images/mushroom.JPG" alt="mushroom sorting">
   <img src="/images/mushroom3.png" alt="mushroom sorting">
    <figcaption>The left figure shows the traditional manual mushroom sorting. The right figure presents several examples to show the features that determine the class of mushroom. The traditional process is quite labor-extensive and it is hard to maintain the quality in terms of classification rate, accuracy, consistency, etc. </figcaption>
   </picture>
-  </body>
+  
 
-  </html>
+  
   <li>3D Object Localization and Reconstruction</li>
   This is useful for grasping and many other possible applications. We will update this part later.
 </ul>
