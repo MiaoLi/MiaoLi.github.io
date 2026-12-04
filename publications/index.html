@@ -21,6 +21,7 @@
 
 
 
+<style id="site-upgrade-20261204">.academic-jump{clear:both;margin:20px 0 25px;padding:15px 0;border-top:1px solid #ddd;border-bottom:1px solid #ddd}.academic-jump h2{font-size:20px;margin:0 0 9px}.academic-jump p{color:#555;font-size:14px;line-height:1.6}.academic-jump-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 18px}.academic-jump-grid a{display:block;padding:8px 0;border-bottom:1px solid #eee;text-decoration:none;color:#304b50}.academic-jump-grid small{display:block;color:#666;font-size:12px;line-height:1.5}.academic-tools{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 20px;align-items:center}.academic-tools button,.academic-tools a{background:white;color:#34545a;border:1px solid #ccd6d5;border-radius:4px;padding:6px 10px;font:inherit;font-size:13px;cursor:pointer;text-decoration:none}.academic-tools button[aria-pressed=true]{background:#34545a;color:white}.academic-tools input{padding:8px;border:1px solid #ccd6d5;border-radius:4px;min-width:180px;font:inherit}.academic-jump a:hover,.academic-tools a:hover{text-decoration:underline}html{scroll-padding-top:20px}@media(max-width:600px){.academic-jump-grid{grid-template-columns:1fr}.pull-left{float:none!important;max-width:100%;margin:0 auto 16px!important}.academic-tools input{width:100%;box-sizing:border-box}}</style>
 </head>
 
 
@@ -132,7 +133,7 @@
     <div class="selected-pub"><a href="https://doi.org/10.1016/j.rcim.2024.102882"><img src="/images/cfrp-patch-repair-paper-schematic.svg" alt="CFRP robotic inspection and repair" /></a><div class="sp-text"><strong>Robotized CFRP Detection and In-situ Repair</strong>Robotics and Computer-Integrated Manufacturing, 2025.</div></div>
     <div class="selected-pub"><a href="https://doi.org/10.1109/TASE.2024.3416827"><img src="/images/autonomous-ultrasound.png" alt="Robotic ultrasound" /></a><div class="sp-text"><strong>Learning Freehand Ultrasound</strong>IEEE Transactions on Automation Science and Engineering, 2025.</div></div>
   </div>
-  <h2 style="margin-top:10px;">Complete Publication List</h2>
+  <h2 style="margin-top:10px;">Complete Publication List</h2><div class="academic-tools"><input id="pub-search" type="search" placeholder="Search titles, authors, venues" aria-label="Search publications"><a href="#pub-2026">2026</a><a href="#pub-2025">2025</a><a href="#pub-2024">2024</a><a href="#pub-2023">2023</a><a href="#pub-2022">2022</a><a href="#pub-2021">2021</a><a href="#pub-2020">2020</a><span id="pub-count" aria-live="polite"></span></div>
 <section class="year-group" id="pub-2026">
     <h2>2026</h2>
     <ol>
@@ -311,7 +312,7 @@
 	var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
 	})();
 	</script>
-  </body>
+  <script>(function(){var input=document.getElementById('pub-search');if(!input)return;function filter(){var q=input.value.toLowerCase().trim(),n=0;document.querySelectorAll('.year-group').forEach(function(g){var count=0;g.querySelectorAll('li').forEach(function(li){li.hidden=!li.textContent.toLowerCase().includes(q);if(!li.hidden)count++});g.hidden=count===0;n+=count});document.getElementById('pub-count').textContent=n+' publications'}input.addEventListener('input',filter);filter()})();</script></body>
 </html>
 <!-- d.050600.062508.030515.080516 | "Baby, I'm Yours" -->
 
