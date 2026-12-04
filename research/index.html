@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 
   <head>
   <meta charset="utf-8">
@@ -7,12 +7,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <title>Research | Dr. Miao Li</title>
-  <meta name="description" content="Research on reliable grasping, dexterous manipulation and collaborative robotic systems.">
+  <meta name="description" content="TODO
+">
 
   <link rel="stylesheet" href="/css/main.css">
-  <link rel="canonical" href="https://miaoli.github.io/research/">
-  <link rel="alternate" hreflang="en" href="https://miaoli.github.io/research/">
-  <link rel="alternate" hreflang="zh-CN" href="https://miaoli.github.io/zh/research/">
+  <link rel="canonical" href="http://localhost:4000/research/">
   <link rel="alternate" type="application/rss+xml" title="Dr. Miao Li" href="http://localhost:4000/feed.xml" />
 <link rel='stylesheet' id='open-sans-css'  href='//fonts.googleapis.com/css?family=Open+Sans%3A300italic%2C400italic%2C600italic%2C300%2C400%2C600&#038;subset=latin%2Clatin-ext&#038;ver=4.2.4' type='text/css' media='all' />
 <link href='http://fonts.googleapis.com/css?family=Titillium+Web:600italic,600,400,400italic' rel='stylesheet' type='text/css'>
@@ -23,7 +22,6 @@
 
 
 <style id="site-upgrade-20261204">.academic-jump{clear:both;margin:20px 0 25px;padding:15px 0;border-top:1px solid #ddd;border-bottom:1px solid #ddd}.academic-jump h2{font-size:20px;margin:0 0 9px}.academic-jump p{color:#555;font-size:14px;line-height:1.6}.academic-jump-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 18px}.academic-jump-grid a{display:block;padding:8px 0;border-bottom:1px solid #eee;text-decoration:none;color:#304b50}.academic-jump-grid small{display:block;color:#666;font-size:12px;line-height:1.5}.academic-tools{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 20px;align-items:center}.academic-tools button,.academic-tools a{background:white;color:#34545a;border:1px solid #ccd6d5;border-radius:4px;padding:6px 10px;font:inherit;font-size:13px;cursor:pointer;text-decoration:none}.academic-tools button[aria-pressed=true]{background:#34545a;color:white}.academic-tools input{padding:8px;border:1px solid #ccd6d5;border-radius:4px;min-width:180px;font:inherit}.academic-jump a:hover,.academic-tools a:hover{text-decoration:underline}html{scroll-padding-top:20px}@media(max-width:600px){.academic-jump-grid{grid-template-columns:1fr}.pull-left{float:none!important;max-width:100%;margin:0 auto 16px!important}.academic-tools input{width:100%;box-sizing:border-box}}</style>
-<style id="ml-project-map">.ml-theme{clear:both;margin:28px 0 16px;border-top:1px solid #d9e2e2;padding-top:14px}.post-content .ml-theme h2{font-size:clamp(21px,4vw,28px);line-height:1.3;margin:0 0 7px}.ml-theme p,.ml-cross{color:#45565a}.ml-cross{clear:both;background:#f5f8f8;padding:9px 12px;border-left:3px solid #739293;margin:12px 0 22px;line-height:1.6}.ml-cross a{text-decoration:underline;text-underline-offset:2px}.ml-figure{margin:16px 0 22px}.ml-figure img{display:block;max-width:100%;width:100%;height:auto;max-height:370px;object-fit:contain}.ml-figure figcaption{margin-top:7px;color:#555;font-size:13px}.ml-archive{margin-top:24px;clear:both}.ml-archive summary{cursor:pointer;font-weight:600;padding:10px 0}.post-content iframe{max-width:100%}.post-content .composite-paper-gallery{grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:12px}.post-content .composite-paper-gallery img{height:auto!important;max-height:220px;object-fit:contain!important}@media(max-width:650px){.post-content .composite-paper-gallery{grid-template-columns:1fr}.post-content .pull-right,.post-content .pull-left{float:none!important;max-width:100%;margin:0 auto 16px!important}}</style>
 </head>
 
 
@@ -111,10 +109,28 @@
 
   <article class="post-content">
 
- <nav class="academic-jump" aria-label="Three research questions"><h2>Three research questions</h2><p>How can robots grasp reliably, manipulate skillfully, and work together in real systems?</p><div class="academic-jump-grid"><a href="#grasp-reliably"><strong>01 · Grasp reliably</strong><small>Dexterous hand design, grasp planning and tactile adaptation</small></a>
-<a href="#manipulate-skillfully"><strong>02 · Manipulate skillfully</strong><small>Compliant skills, learning from demonstration and VLA</small></a>
-<a href="#work-together"><strong>03 · Work together</strong><small>Human–robot interaction and dual-arm coordination</small></a></div></nav>
-
+ <section class="research-intro" aria-label="Research overview">
+  <p class="research-lead"><strong>We study how robots acquire dexterous physical intelligence:</strong> how to design capable hands, perceive and reason about contact, learn reusable manipulation skills, and transfer those skills to complex real-world systems.</p>
+  <p class="research-sublead">The research is organized as a connected chain—from the physical interface to sensing, learning and deployment—rather than as a collection of isolated algorithms.</p>
+  <div class="research-roadmap">
+    <a href="#hand-design"><span>01</span><strong>Mechanical Intelligence</strong><small>Hand morphology · compliant mechanisms · tactile-integrated design</small></a>
+    <a href="#grasp-planning"><span>02</span><strong>Contact-rich Manipulation</strong><small>Grasping · tactile perception · force control · adaptation</small></a>
+    <a href="#vla-research"><span>03</span><strong>Embodied Learning & VLA</strong><small>Human demonstrations · multimodal policies · generalization · safety</small></a>
+    <a href="#composite-layup"><span>04</span><strong>Robotic Systems & Manufacturing</strong><small>Human–robot collaboration · composite processes · real-world validation</small></a>
+  </div>
+</section>
+<style>
+.research-intro{margin:8px 0 22px;}
+.research-lead{font-size:18px;line-height:1.55;margin:0 0 8px;text-align:justify;color:#303a40;}
+.research-sublead{font-size:14px;line-height:1.6;color:#606b72;margin:0 0 16px;}
+.research-roadmap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:16px 0 22px;}
+.research-roadmap a{display:block;padding:13px 15px;border:1px solid #e1e6e9;border-radius:9px;text-decoration:none;background:#fff;min-width:0;}
+.research-roadmap a:hover{border-color:#9aadb7;background:#fbfcfc;}
+.research-roadmap span{display:block;font-size:11px;letter-spacing:1px;color:#8a969c;margin-bottom:5px;}
+.research-roadmap strong{display:block;font-size:15px;color:#273a45;margin-bottom:4px;}
+.research-roadmap small{display:block;font-size:12px;line-height:1.45;color:#66737a;}
+@media(max-width:620px){.research-roadmap{grid-template-columns:1fr}.research-lead{font-size:16px;}}
+</style>
 
 <style>
     .lasm-map{position:relative;display:grid;grid-template-columns:1fr 150px 1fr;grid-template-rows:auto 105px;gap:14px;align-items:center;}
@@ -151,7 +167,7 @@
 
     <figure class="lasm-scene lasm-left">
       <img src="/images/tactilepalm.png" alt="Tactile sensing and grasp adaptation research" />
-      <figcaption><strong>Grasp Reliably</strong>tactile sensing · grasp stability · contact adaptation</figcaption>
+      <figcaption><strong>Grasp Stable</strong>tactile sensing · grasp stability · contact adaptation</figcaption>
     </figure>
 
     <div class="lasm-core">
@@ -163,7 +179,7 @@
       <img src="https://raw.githubusercontent.com/xtli12/RGMP/main/figs/Human-robot_interaction.gif"
            onerror="this.onerror=null;this.src='/images/graspada.png'"
            alt="Humanoid manipulation and embodied learning research" />
-      <figcaption><strong>Manipulate Skillfully</strong>VLA · embodied learning · contact-rich skills</figcaption>
+      <figcaption><strong>Manipulate Well</strong>VLA · embodied learning · contact-rich skills</figcaption>
     </figure>
 
     <figure class="lasm-scene lasm-bottom">
@@ -197,8 +213,7 @@
 .rep-papers .venue{white-space:nowrap;color:#8a5a2b;font-weight:700;}
 </style>
 
-<div class="ml-theme"><h2 id="grasp-reliably">01 · Grasp Reliably</h2><p>Design hands and controllers that maintain stable contact despite changes in shape, friction and load.</p></div>
-<h2 id="hand-design"><strong>Hand Design</strong></h2>
+<section class="academic-jump"><h2>Explore the research</h2><p>Follow the research chain, or jump directly to a specific technical topic.</p><div class="academic-jump-grid"><a href="#hand-design"><strong>01 · Mechanical intelligence</strong><small>Hand design and compliant mechanisms</small></a><a href="#grasp-planning"><strong>02 · Grasp planning</strong><small>Object geometry and task-specific contact</small></a><a href="#grasp-adaptation"><strong>03 · Grasp adaptation</strong><small>Stability and adaptive control</small></a><a href="#compliant-manipulation"><strong>04 · Contact-rich skills</strong><small>Force control and learning from demonstration</small></a><a href="#vla-research"><strong>05 · Embodied learning</strong><small>VLA, multimodal policies and safety</small></a><a href="#composite-layup"><strong>06 · Real-world manufacturing</strong><small>Composite manufacturing, inspection and repair</small></a></div></section><h2 id="hand-design"><strong>Hand Design</strong></h2>
 <p style="text-align:justify;">
   Our work on <strong>robotic hand design</strong> explores how mechanical intelligence, compliant morphology, sensing and task requirements can be co-designed rather than treated separately. The research spans task-oriented soft-finger optimization, variable-stiffness actuators, anthropomorphic tendon-driven soft hands, tactile palms and skin-inspired sensors, miniature magnetic grippers, and translation toward lightweight dexterous hands for real-world robots.
 </p>
@@ -291,6 +306,67 @@
 
 <hr style="clear:both;" />
 
+<h2 id="vla-research"><strong>Vision-Language-Action (VLA) Models and Embodied Robot Learning</strong></h2>
+<p style="text-align:justify;">A major focus of our recent work is bridging high-level visual-language understanding with robust, data-efficient robot actions. In <strong>RGMP</strong> (AAAI 2026), a geometric-prior skill selector connects natural-language commands, object shape and spatial relations to executable grasping skills, while an adaptive recursive policy learns robot motion from limited demonstrations. We are extending this direction toward multimodal VLA learning, in-context imitation, human–robot co-creation and robustness of robotic foundation policies. <a href="https://doi.org/10.1609/aaai.v40i18.38539">[AAAI 2026 paper]</a> <a href="https://arxiv.org/abs/2609.07581">[ICI-VLA]</a> <a href="https://github.com/xtli12/RGMP">[RGMP project]</a></p>
+<div class="rep-papers"><strong>Representative papers:</strong>
+<a href="https://doi.org/10.1609/aaai.v40i18.38539">RGMP: Recurrent Geometric-prior Multimodal Policy for Generalizable Humanoid Robot Manipulation</a> — <span class="venue">AAAI 2026</span>;
+<a href="https://arxiv.org/abs/2602.03153">When Attention Betrays: Erasing Backdoor Attacks in Robotic Policies by Reconstructing Visual Tokens</a> — <span class="venue">ICRA 2026</span>;
+<a href="https://doi.org/10.1360/SST-2025-0312">Adaptive Dexterous Manipulation for Humanoid Robots via a Guided Tactile Multimodal Foundation Model</a> — <span class="venue">Sci. Sin. Tech. 2026</span>.
+</div>
+<div class="research-gallery">
+  <figure><a href="https://github.com/xtli12/RGMP"><img src="https://raw.githubusercontent.com/xtli12/RGMP/main/figs/Human-robot_interaction.gif" loading="lazy" onerror="this.onerror=null;this.src='/images/graspada.png'" alt="RGMP humanoid robot human-robot interaction experiment" /></a><figcaption>Real humanoid interaction from the RGMP project.</figcaption></figure>
+  <figure><a href="https://github.com/xtli12/RGMP"><img src="https://raw.githubusercontent.com/xtli12/RGMP/main/figs/Generalization_grasping.gif" loading="lazy" onerror="this.onerror=null;this.src='/images/posefusion.png'" alt="RGMP humanoid robot generalization grasping experiment" /></a><figcaption>Generalization to new objects and scenes.</figcaption></figure>
+  <figure><a href="https://github.com/xtli12/Co-policy"><img src="https://raw.githubusercontent.com/xtli12/Co-policy/main/figs/Co-create/Semantic3x.gif" loading="lazy" onerror="this.onerror=null;this.src='/images/softhand.png'" alt="Humanoid robot music co-creation experiment in Co-policy" /></a><figcaption>Co-policy: responsive human–robot co-creation as another VLA-style embodied task.</figcaption></figure>
+</div>
+
+
+<h2 id="composite-layup"><strong>Robotic Composite Manufacturing, Inspection and Repair</strong></h2>
+<p style="text-align:justify;">Our composite-material research connects <strong>robotic layup planning</strong>, <strong>automated fiber placement</strong>, and <strong>online defect detection and in-situ repair</strong>. We treat composite manufacturing as a contact-rich robotic manipulation problem, combining motion planning, process constraints, sensing and repair.</p>
+
+<div class="rep-papers"><strong>Representative papers:</strong>
+<a href="https://doi.org/10.1016/j.engappai.2024.108518">Path Planning for Dual-arm Fiber Patch Placement with Temperature Loss Constraints</a> — <span class="venue">EAAI 2024</span>;
+<a href="https://doi.org/10.16383/j.aas.c230149">A Review on Robotized Automated Lay-up Technology for Composite Material Manufacturing</a> — <span class="venue">AAS 2024</span>;
+<a href="https://doi.org/10.1016/j.rcim.2024.102882">Robotized Defect Detection and In-situ Repair for CFRP Manufacturing</a> — <span class="venue">RCIM 2025</span>.
+</div>
+
+<div class="research-gallery composite-paper-gallery" style="grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:12px;">
+  <figure>
+    <a href="https://commons.wikimedia.org/wiki/File:Automated_Fibre_Placement_Robot.jpg" target="_blank" rel="noopener noreferrer">
+      <img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Automated_Fibre_Placement_Robot.jpg?width=1200"
+           loading="lazy"
+           alt="Industrial robot performing automated fibre placement"
+           style="height:220px;object-fit:cover;" />
+    </a>
+    <figcaption><strong>Automated fibre placement in industry</strong><br />A real robotic AFP system laying composite material on complex tooling.</figcaption>
+  </figure>
+
+  <figure>
+    <a href="https://doi.org/10.1016/j.engappai.2024.108518" target="_blank" rel="noopener noreferrer">
+      <img src="https://ars.els-cdn.com/content/image/1-s2.0-S0952197624006766-gr1.jpg"
+           loading="lazy"
+           onerror="this.onerror=null;this.src='/images/cfrp-robot-workflow.svg'"
+           alt="Dual-arm collaborative composite layup research system"
+           style="height:220px;object-fit:cover;" />
+    </a>
+    <figcaption><strong>Dual-arm fiber patch placement</strong><br />Temperature-aware planning for collaborative robotic composite layup.</figcaption>
+  </figure>
+
+  <figure>
+    <a href="https://doi.org/10.1016/j.rcim.2024.102882" target="_blank" rel="noopener noreferrer">
+      <img src="https://ars.els-cdn.com/content/image/1-s2.0-S0736584524001698-gr2.jpg"
+           loading="lazy"
+           onerror="this.onerror=null;this.src='https://ars.els-cdn.com/content/image/1-s2.0-S0736584524001698-gr1.jpg';"
+           alt="Robotized CFRP defect detection and in-situ repair experiment"
+           style="height:220px;object-fit:cover;" />
+    </a>
+    <figcaption><strong>Detection and in-situ repair</strong><br />Robotized inspection and defect-specific repair for CFRP manufacturing.</figcaption>
+  </figure>
+</div>
+
+<hr style="clear:both;" />
+<details class="research-archive" style="margin-top:26px;">
+<summary style="cursor:pointer;font-size:22px;font-weight:600;padding:10px 0;border-top:1px solid #ddd;">Earlier Research & Technical Archive</summary>
+<div style="padding-top:12px;">
 <h2 id="grasp-planning"><strong>Grasp Planning</strong></h2>
 
 <p style="text-align:justify;"> Choosing an optimal grasp for a given object is one of the core problems in robotic grasping. The optimality is constrained by the hand kinematics, task at hand and the object properties (shape, dynamics, friction, etc.). In this research, we study how the hand kinematics, object shape and task requirements influence the grasp planning process. This part includes traditional model-based planning as well as learning-based approaches.</p>
@@ -347,7 +423,7 @@ using a 16 DOF robotic hand – Allegro Hand, on a variety of tool-using tasks.<
 <a href="https://doi.org/10.1177/0278364914559752">Hierarchical Fingertip Space: A Unified Framework for Grasp Planning and In-hand Grasp Adaptation</a> — <span class="venue">IJRR 2016</span>.
 </div>
 
-<h3 id="object-level-impedance">Learning Object-level Impedance Control</h3>
+<h3 id="learning-grasp-stability">Learning Object-level Impedance Control</h3>
 <div class="pull-right" style="width: 300px; margin-right: 0px;">
   <p><img src="/images/object-level-impedance.PNG" alt="Visualization of learning object-level impedance." /></p>
 </div>
@@ -399,8 +475,6 @@ conducted on an Allegro hand mounted on a Kuka LWR arm.</p>
 
 <p><br /></p>
 
-<p class="ml-cross"><strong>See it in use:</strong> <a href="/applications/#handx-tactile">HandX tactile data</a> · <a href="/applications/#robotic-grasping">industrial picking</a></p>
-<div class="ml-theme"><h2 id="manipulate-skillfully">02 · Manipulate Skillfully</h2><p>Learn and adapt contact-rich skills from human demonstrations, then use sensory feedback to execute them.</p></div>
 <h2 id="compliant-manipulation"><strong>Compliant Manipulation</strong></h2>
 
 <p style="text-align:justify;">Object manipulation is a challenging task for robotics, as the physics involved in object interaction is complex and hard to express analytically. Extended from the robotic grasping research, in this research we study the underlying interaction model between the object and the environment. To enable robust physical interaction with the environment, different models have been investigated to represent the task at hand, including modular approach, manifold learning, etc. To facilitate the model learning process, we adopt the learning from demonstration framework where the data collected from demonstration are used from model training. </p>
@@ -451,70 +525,7 @@ the learned skill model is further integrated with an adaptive controller that o
 <!-- <div class="pull-right" style="width: 400px; margin-right: 20px;">
   <p><img src="/images/polishing.PNG" alt="Visualization of force-based-skill." /></p> -->
 
-<h2 id="vla-research"><strong>Vision-Language-Action (VLA) Models and Embodied Robot Learning</strong></h2>
-<p style="text-align:justify;">A major focus of our recent work is bridging high-level visual-language understanding with robust, data-efficient robot actions. In <strong>RGMP</strong> (AAAI 2026), a geometric-prior skill selector connects natural-language commands, object shape and spatial relations to executable grasping skills, while an adaptive recursive policy learns robot motion from limited demonstrations. We are extending this direction toward multimodal VLA learning, in-context imitation, human–robot co-creation and robustness of robotic foundation policies. <a href="https://doi.org/10.1609/aaai.v40i18.38539">[AAAI 2026 paper]</a> <a href="https://arxiv.org/abs/2609.07581">[ICI-VLA]</a> <a href="https://github.com/xtli12/RGMP">[RGMP project]</a></p>
-<div class="rep-papers"><strong>Representative papers:</strong>
-<a href="https://doi.org/10.1609/aaai.v40i18.38539">RGMP: Recurrent Geometric-prior Multimodal Policy for Generalizable Humanoid Robot Manipulation</a> — <span class="venue">AAAI 2026</span>;
-<a href="https://arxiv.org/abs/2602.03153">When Attention Betrays: Erasing Backdoor Attacks in Robotic Policies by Reconstructing Visual Tokens</a> — <span class="venue">ICRA 2026</span>;
-<a href="https://doi.org/10.1360/SST-2025-0312">Adaptive Dexterous Manipulation for Humanoid Robots via a Guided Tactile Multimodal Foundation Model</a> — <span class="venue">Sci. Sin. Tech. 2026</span>.
-</div>
-<div class="research-gallery">
-  <figure><a href="https://github.com/xtli12/RGMP"><img src="https://raw.githubusercontent.com/xtli12/RGMP/main/figs/Human-robot_interaction.gif" loading="lazy" onerror="this.onerror=null;this.src='/images/graspada.png'" alt="RGMP humanoid robot human-robot interaction experiment" /></a><figcaption>Real humanoid interaction from the RGMP project.</figcaption></figure>
-  <figure><a href="https://github.com/xtli12/RGMP"><img src="https://raw.githubusercontent.com/xtli12/RGMP/main/figs/Generalization_grasping.gif" loading="lazy" onerror="this.onerror=null;this.src='/images/posefusion.png'" alt="RGMP humanoid robot generalization grasping experiment" /></a><figcaption>Generalization to new objects and scenes.</figcaption></figure>
-  <figure><a href="https://github.com/xtli12/Co-policy"><img src="https://raw.githubusercontent.com/xtli12/Co-policy/main/figs/Co-create/Semantic3x.gif" loading="lazy" onerror="this.onerror=null;this.src='/images/softhand.png'" alt="Humanoid robot music co-creation experiment in Co-policy" /></a><figcaption>Co-policy: responsive human–robot co-creation as another VLA-style embodied task.</figcaption></figure>
-</div>
-
-
-<p class="ml-cross"><strong>See it in use:</strong> <a href="/applications/#autonomous-ultrasound">autonomous ultrasound</a> · <a href="/applications/#ai-for-science">scientific experiments</a></p>
-<div class="ml-theme"><h2 id="work-together">03 · Work Together</h2><p>Coordinate humans, robots and multiple arms around a shared task. Co-policy explores responsive human–robot collaboration; dual-arm fiber patch placement tests coordination under manufacturing constraints.</p></div>
-<p class="ml-cross"><strong>Representative project:</strong> <a href="https://github.com/xtli12/Co-policy">Co-policy</a></p>
-<h2 id="composite-layup"><strong>Robotic Composite Manufacturing, Inspection and Repair</strong></h2>
-<p style="text-align:justify;">Our composite-material research connects <strong>robotic layup planning</strong>, <strong>automated fiber placement</strong>, and <strong>online defect detection and in-situ repair</strong>. We treat composite manufacturing as a contact-rich robotic manipulation problem, combining motion planning, process constraints, sensing and repair.</p>
-
-<div class="rep-papers"><strong>Representative papers:</strong>
-<a href="https://doi.org/10.1016/j.engappai.2024.108518">Path Planning for Dual-arm Fiber Patch Placement with Temperature Loss Constraints</a> — <span class="venue">EAAI 2024</span>;
-<a href="https://doi.org/10.16383/j.aas.c230149">A Review on Robotized Automated Lay-up Technology for Composite Material Manufacturing</a> — <span class="venue">AAS 2024</span>;
-<a href="https://doi.org/10.1016/j.rcim.2024.102882">Robotized Defect Detection and In-situ Repair for CFRP Manufacturing</a> — <span class="venue">RCIM 2025</span>.
-</div>
-
-<div class="research-gallery composite-paper-gallery">
-  <figure>
-    <a href="https://commons.wikimedia.org/wiki/File:Automated_Fibre_Placement_Robot.jpg" target="_blank" rel="noopener noreferrer">
-      <img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Automated_Fibre_Placement_Robot.jpg?width=1200"
-           loading="lazy"
-           alt="Industrial robot performing automated fibre placement"
-           style="height:220px;object-fit:cover;" />
-    </a>
-    <figcaption><strong>Automated fibre placement in industry</strong><br />A real robotic AFP system laying composite material on complex tooling.</figcaption>
-  </figure>
-
-  <figure>
-    <a href="https://doi.org/10.1016/j.engappai.2024.108518" target="_blank" rel="noopener noreferrer">
-      <img src="https://ars.els-cdn.com/content/image/1-s2.0-S0952197624006766-gr1.jpg"
-           loading="lazy"
-           onerror="this.onerror=null;this.src='/images/cfrp-robot-workflow.svg'"
-           alt="Dual-arm collaborative composite layup research system"
-           style="height:220px;object-fit:cover;" />
-    </a>
-    <figcaption><strong>Dual-arm fiber patch placement</strong><br />Temperature-aware planning for collaborative robotic composite layup.</figcaption>
-  </figure>
-
-  <figure>
-    <a href="https://doi.org/10.1016/j.rcim.2024.102882" target="_blank" rel="noopener noreferrer">
-      <img src="https://ars.els-cdn.com/content/image/1-s2.0-S0736584524001698-gr2.jpg"
-           loading="lazy"
-           onerror="this.onerror=null;this.src='/images/cfrp-patch-repair-paper-schematic.svg';"
-           alt="Robotized CFRP defect detection and in-situ repair experiment"
-           style="height:220px;object-fit:cover;" />
-    </a>
-    <figcaption><strong>Detection and in-situ repair</strong><br />Robotized inspection and defect-specific repair for CFRP manufacturing.</figcaption>
-  </figure>
-</div>
-
-<hr style="clear:both;" />
-<p class="ml-cross"><strong>See it in use:</strong> <a href="/applications/#industrial-manufacturing">composite manufacturing case</a> · <a href="/applications/#tianwen-humanoid">Tianwen / Yuanyou</a></p>
-<details class="ml-archive"><summary>Additional studies and technical archive</summary><div>
-<h2 id="recent-works"><strong>Additional Studies</strong></h2>
+<h2 id="recent-works"><strong>Recent Works</strong></h2>
 <div class="rep-papers"><strong>Representative papers:</strong>
 A Biomimetic Tactile Palm for Robotic Object Manipulation — <span class="venue">RA-L 2022</span>;
 Learning Ultrasound Scanning Skills from Human Demonstrations — <span class="venue">Sci. China Inf. Sci. 2021</span>;
@@ -618,7 +629,7 @@ sional feature space using an encoder-decoder structure network. Then,
 the rarity and graspness scores are computed for each object shape using
 outlier detection and grasp quality criteria. Finally, new objects are gen-
 erated in feature space leveraging the original high rarity and graspness
-score objects' feature. Experimental results show that the grasp ability of a deep-learning-based grasp planning network can be effectively
+score objects' feature. Experimental results show that the grasp ability of a deep-learning-based grasp planning network can be eectively
 improved with the generated object shapes.
 <p><br /></p>
 
@@ -696,7 +707,11 @@ performance in new scenarios.
 	Moving forward, our project aims to propose a learning-based approach utilizing the finite element method (FEM) to model real-time IK computation on highly nonlinear soft hand. 
 	The ultimate objective is to enhance the control accuracy and response frequency of the entire system.
 <p><br /></p>
-</div></details>
+
+</div>
+  
+</div>
+</details>
 </article>
 
 </div>
