@@ -21,6 +21,26 @@
 
 
 <style id="site-upgrade-20261204">.academic-jump{clear:both;margin:20px 0 25px;padding:15px 0;border-top:1px solid #ddd;border-bottom:1px solid #ddd}.academic-jump h2{font-size:20px;margin:0 0 9px}.academic-jump p{color:#555;font-size:14px;line-height:1.6}.academic-jump-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 18px}.academic-jump-grid a{display:block;padding:8px 0;border-bottom:1px solid #eee;text-decoration:none;color:#304b50}.academic-jump-grid small{display:block;color:#666;font-size:12px;line-height:1.5}.academic-tools{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 20px;align-items:center}.academic-tools button,.academic-tools a{background:white;color:#34545a;border:1px solid #ccd6d5;border-radius:4px;padding:6px 10px;font:inherit;font-size:13px;cursor:pointer;text-decoration:none}.academic-tools button[aria-pressed=true]{background:#34545a;color:white}.academic-tools input{padding:8px;border:1px solid #ccd6d5;border-radius:4px;min-width:180px;font:inherit}.academic-jump a:hover,.academic-tools a:hover{text-decoration:underline}html{scroll-padding-top:20px}@media(max-width:600px){.academic-jump-grid{grid-template-columns:1fr}.pull-left{float:none!important;max-width:100%;margin:0 auto 16px!important}.academic-tools input{width:100%;box-sizing:border-box}}</style>
+
+<style id="homepage-brand-upgrade-20261205">
+.brand-hero{clear:both;margin:4px 0 30px;padding:34px 32px;border:1px solid #e0e6e3;background:linear-gradient(135deg,#f8faf8 0%,#eef3ef 100%);}
+.brand-kicker{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:#5c746c;font-weight:700;margin-bottom:10px}
+.brand-hero h1{font-size:34px;line-height:1.18;margin:0 0 12px;color:#263f3a;font-weight:700}
+.brand-hero p{max-width:760px;margin:0;color:#50635e;font-size:15px;line-height:1.65}
+.brand-keywords{margin-top:16px;display:flex;flex-wrap:wrap;gap:7px}
+.brand-keywords span{border:1px solid #cfd9d5;border-radius:999px;padding:5px 9px;background:#fff;color:#4d655e;font-size:10px;font-weight:700}
+.highlight-strip{clear:both;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid #dde4e1;border-bottom:1px solid #dde4e1;margin:24px 0 28px}
+.highlight-item{padding:16px 12px;text-align:center;border-right:1px solid #e3e8e6}.highlight-item:last-child{border-right:0}
+.highlight-number{display:block;font-size:25px;line-height:1.15;font-weight:700;color:#2f5248}.highlight-label{display:block;margin-top:4px;font-size:10px;line-height:1.4;color:#6b7d77;text-transform:uppercase;letter-spacing:.55px}
+.featured-projects{clear:both;margin:27px 0 31px}.featured-projects h2{font-size:22px;margin:0 0 7px}.featured-projects>p{margin:0 0 14px;color:#5d6c68;font-size:13px;line-height:1.6}
+.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.project-card{position:relative;display:block;min-height:150px;padding:20px;border:1px solid #dce4e1;background:#fff;text-decoration:none;overflow:hidden}
+.project-card:after{content:"";position:absolute;width:120px;height:120px;border:1px solid #d7e2dc;border-radius:50%;right:-35px;top:-25px;box-shadow:0 0 0 22px rgba(92,125,110,.035),0 0 0 45px rgba(92,125,110,.02)}
+.project-index{font-size:9px;letter-spacing:1.1px;font-weight:800;color:#9b674b}.project-card h3{position:relative;z-index:1;font-size:18px;margin:20px 0 5px;color:#304d45}.project-card p{position:relative;z-index:1;margin:0;max-width:85%;font-size:11px;line-height:1.55;color:#697974}.project-card strong{position:relative;z-index:1;font-size:9px;color:#8a5a43;text-transform:uppercase;letter-spacing:.7px}
+.research-path .academic-jump-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid #e6e9e8}.research-path .academic-jump-grid a{padding:14px 12px;border-right:1px solid #e6e9e8;border-bottom:0}.research-path .academic-jump-grid a:last-child{border-right:0}.research-step{display:block;font-size:9px;color:#9b674b;letter-spacing:1px;font-weight:800;margin-bottom:5px}.research-path strong{font-size:14px}.research-path small{margin-top:4px}
+#join-us{scroll-margin-top:24px}
+@media(max-width:760px){.brand-hero{padding:24px 20px}.brand-hero h1{font-size:27px}.highlight-strip{grid-template-columns:repeat(2,1fr)}.highlight-item:nth-child(2){border-right:0}.highlight-item:nth-child(-n+2){border-bottom:1px solid #e3e8e6}.project-grid{grid-template-columns:1fr}.research-path .academic-jump-grid{grid-template-columns:1fr}.research-path .academic-jump-grid a{border-right:0;border-bottom:1px solid #e6e9e8}}
+</style>
 </head>
 
 
@@ -59,10 +79,10 @@
     </li>
     
     
-     <li><a href="/applications/" class="page-link">应用（英文）</a>
+     <li><a href="/applications/" class="page-link">机器人与应用</a>
     
     </li>
-    <li><a href="/" class="page-link" style="font-weight:600;">English</a></li>
+    <li><a href="#news" class="page-link">动态</a></li><li><a href="#join-us" class="page-link">加入我们</a></li><li><a href="/" class="page-link" style="font-weight:600;">English</a></li>
     
     </ul>
 
@@ -100,7 +120,19 @@
 
     <div class="page-content">
       <div class="wrapper">
-        <h1 id="about">个人简介</h1>
+        <section class="brand-hero" id="brand-hero-zh">
+  <div class="brand-kicker">机器人 · 具身智能 · 物理智能</div>
+  <h1>让机器人以接近人类的灵巧能力，真正操作现实世界。</h1>
+  <p>我的研究连接可靠抓取、灵巧操作、具身学习与真实部署，从灵巧手、触觉感知延伸到人形机器人、医疗机器人与 AI4Science。</p>
+  <div class="brand-keywords"><span>机器人抓取</span><span>灵巧操作</span><span>具身智能</span><span>物理 AI</span></div>
+</section>
+<div class="highlight-strip" aria-label="研究亮点">
+  <div class="highlight-item"><span class="highlight-number">100+</span><span class="highlight-label">论文</span></div>
+  <div class="highlight-item"><span class="highlight-number">80+</span><span class="highlight-label">专利</span></div>
+  <div class="highlight-item"><span class="highlight-number">30+</span><span class="highlight-label">软件著作权</span></div>
+  <div class="highlight-item"><span class="highlight-number">1,000+</span><span class="highlight-label">2026 HandX 手套目标</span></div>
+</div>
+<h1 id="about">个人简介</h1>
 
 <div class="pull-left" style="width:250px;margin-right:20px;">
   <p><img src="/images/miao.JPG" alt="李淼" /></p>
@@ -129,10 +161,25 @@
 .position-list{margin:8px 0 6px;padding-left:20px;line-height:1.65;}
 .open-positions p{margin:6px 0;line-height:1.5;}
 </style>
-<section class="academic-jump"><h2>研究主线：灵巧操作与物理智能</h2><p>从机器人的物理交互能力出发，连接机构、感知、学习与真实系统。</p><div class="academic-jump-grid"><a href="/research/#hand-design"><strong>灵巧手与机械智能</strong><small>仿生结构、柔顺机构与触觉集成</small></a><a href="/research/#grasp-planning"><strong>抓取与接触操作</strong><small>抓取规划、自适应与力控制</small></a><a href="/research/#vla-research"><strong>具身学习与 VLA</strong><small>多模态学习、泛化与安全</small></a><a href="/applications/"><strong>物理智能的真实应用</strong><small>人形机器人、医疗、产业与 AI4Science</small></a></div></section>
-<section class="open-positions" aria-label="Open positions">
+<section class="academic-jump research-path"><h2>研究主线：抓取 → 操作 → 学习 → 部署</h2><p>从物理交互出发，贯通机构、感知、学习与真实机器人系统。</p><div class="academic-jump-grid">
+<a href="/research/#grasp-planning"><span class="research-step">01 · 抓取</span><strong>可靠抓取</strong><small>抓取规划、触觉感知与自适应控制</small></a>
+<a href="/research/#hand-design"><span class="research-step">02 · 操作</span><strong>灵巧操作</strong><small>灵巧手设计、接触技能与力交互</small></a>
+<a href="/research/#vla-research"><span class="research-step">03 · 学习</span><strong>具身学习</strong><small>多模态策略、VLA、泛化与安全</small></a>
+<a href="/applications/"><span class="research-step">04 · 部署</span><strong>真实机器人系统</strong><small>人形机器人、医疗、产业与 AI4Science</small></a>
+</div></section>
+<section class="featured-projects" id="featured-projects-zh">
+  <h2>代表项目</h2>
+  <p>把机器人操作基础研究与真实平台、数据、模型和应用连接起来。</p>
+  <div class="project-grid">
+    <a class="project-card" href="/applications/#tianwen-humanoid"><span class="project-index">01 · 人形机器人</span><h3>天问 / 远游人形机器人</h3><p>面向真实任务的等比例人形机器人灵巧自主操作平台。</p><strong>查看系统 →</strong></a>
+    <a class="project-card" href="https://www.handx.cloud/" target="_blank" rel="noopener noreferrer"><span class="project-index">02 · 数据</span><h3>HandX 触觉数据手套</h3><p>规模化采集人类动作、交互与触觉经验，为物理 AI 构建产业操作数据。</p><strong>查看 HandX →</strong></a>
+    <a class="project-card" href="/research/#vla-research"><span class="project-index">03 · 模型</span><h3>Cogito 灵巧操作大模型</h3><p>从人类与机器人多模态经验中学习接触丰富的灵巧操作技能。</p><strong>查看研究 →</strong></a>
+    <a class="project-card" href="/applications/"><span class="project-index">04 · AI4SCIENCE</span><h3>自主机器人实验室</h3><p>面向科学实验的灵巧机器人操作与未来自驱动实验室。</p><strong>查看应用 →</strong></a>
+  </div>
+</section>
+<section class="open-positions" id="join-us" aria-label="加入我们">
   <div class="open-positions-head">
-    <h2><strong>招聘信息</strong></h2>
+    <h2><strong>加入我们</strong></h2>
     <span class="open-positions-badge">长期招聘</span>
   </div>
   <p>团队长期招聘优秀研究人员与学生，并提供充足科研支持。<strong>比背景和履历更重要的是，我们希望找到真正热爱机器人、愿意长期动手做真实系统的人——对机器人本身保持好奇，愿意不断实验、失败和迭代，并真正相信可以用机器人解决现实世界的问题、让世界变得更好。</strong></p>
