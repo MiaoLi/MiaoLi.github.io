@@ -21,6 +21,26 @@
 
 
 <style id="site-upgrade-20261204">.academic-jump{clear:both;margin:20px 0 25px;padding:15px 0;border-top:1px solid #ddd;border-bottom:1px solid #ddd}.academic-jump h2{font-size:20px;margin:0 0 9px}.academic-jump p{color:#555;font-size:14px;line-height:1.6}.academic-jump-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 18px}.academic-jump-grid a{display:block;padding:8px 0;border-bottom:1px solid #eee;text-decoration:none;color:#304b50}.academic-jump-grid small{display:block;color:#666;font-size:12px;line-height:1.5}.academic-tools{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 20px;align-items:center}.academic-tools button,.academic-tools a{background:white;color:#34545a;border:1px solid #ccd6d5;border-radius:4px;padding:6px 10px;font:inherit;font-size:13px;cursor:pointer;text-decoration:none}.academic-tools button[aria-pressed=true]{background:#34545a;color:white}.academic-tools input{padding:8px;border:1px solid #ccd6d5;border-radius:4px;min-width:180px;font:inherit}.academic-jump a:hover,.academic-tools a:hover{text-decoration:underline}html{scroll-padding-top:20px}@media(max-width:600px){.academic-jump-grid{grid-template-columns:1fr}.pull-left{float:none!important;max-width:100%;margin:0 auto 16px!important}.academic-tools input{width:100%;box-sizing:border-box}}</style>
+
+<style id="homepage-brand-upgrade-20261205">
+.brand-hero{clear:both;margin:4px 0 30px;padding:34px 32px;border:1px solid #e0e6e3;background:linear-gradient(135deg,#f8faf8 0%,#eef3ef 100%);}
+.brand-kicker{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:#5c746c;font-weight:700;margin-bottom:10px}
+.brand-hero h1{font-size:34px;line-height:1.18;margin:0 0 12px;color:#263f3a;font-weight:700}
+.brand-hero p{max-width:760px;margin:0;color:#50635e;font-size:15px;line-height:1.65}
+.brand-keywords{margin-top:16px;display:flex;flex-wrap:wrap;gap:7px}
+.brand-keywords span{border:1px solid #cfd9d5;border-radius:999px;padding:5px 9px;background:#fff;color:#4d655e;font-size:10px;font-weight:700}
+.highlight-strip{clear:both;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid #dde4e1;border-bottom:1px solid #dde4e1;margin:24px 0 28px}
+.highlight-item{padding:16px 12px;text-align:center;border-right:1px solid #e3e8e6}.highlight-item:last-child{border-right:0}
+.highlight-number{display:block;font-size:25px;line-height:1.15;font-weight:700;color:#2f5248}.highlight-label{display:block;margin-top:4px;font-size:10px;line-height:1.4;color:#6b7d77;text-transform:uppercase;letter-spacing:.55px}
+.featured-projects{clear:both;margin:27px 0 31px}.featured-projects h2{font-size:22px;margin:0 0 7px}.featured-projects>p{margin:0 0 14px;color:#5d6c68;font-size:13px;line-height:1.6}
+.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.project-card{position:relative;display:block;min-height:150px;padding:20px;border:1px solid #dce4e1;background:#fff;text-decoration:none;overflow:hidden}
+.project-card:after{content:"";position:absolute;width:120px;height:120px;border:1px solid #d7e2dc;border-radius:50%;right:-35px;top:-25px;box-shadow:0 0 0 22px rgba(92,125,110,.035),0 0 0 45px rgba(92,125,110,.02)}
+.project-index{font-size:9px;letter-spacing:1.1px;font-weight:800;color:#9b674b}.project-card h3{position:relative;z-index:1;font-size:18px;margin:20px 0 5px;color:#304d45}.project-card p{position:relative;z-index:1;margin:0;max-width:85%;font-size:11px;line-height:1.55;color:#697974}.project-card strong{position:relative;z-index:1;font-size:9px;color:#8a5a43;text-transform:uppercase;letter-spacing:.7px}
+.research-path .academic-jump-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid #e6e9e8}.research-path .academic-jump-grid a{padding:14px 12px;border-right:1px solid #e6e9e8;border-bottom:0}.research-path .academic-jump-grid a:last-child{border-right:0}.research-step{display:block;font-size:9px;color:#9b674b;letter-spacing:1px;font-weight:800;margin-bottom:5px}.research-path strong{font-size:14px}.research-path small{margin-top:4px}
+#join-us{scroll-margin-top:24px}
+@media(max-width:760px){.brand-hero{padding:24px 20px}.brand-hero h1{font-size:27px}.highlight-strip{grid-template-columns:repeat(2,1fr)}.highlight-item:nth-child(2){border-right:0}.highlight-item:nth-child(-n+2){border-bottom:1px solid #e3e8e6}.project-grid{grid-template-columns:1fr}.research-path .academic-jump-grid{grid-template-columns:1fr}.research-path .academic-jump-grid a{border-right:0;border-bottom:1px solid #e6e9e8}}
+</style>
 </head>
 
 
@@ -59,10 +79,10 @@
     </li>
     
     
-     <li><a href="/applications/" class="page-link">Applications</a>
+     <li><a href="/applications/" class="page-link">Robots &amp; Applications</a>
     
     </li>
-    <li><a href="/zh/" class="page-link" style="font-weight:600;">中文</a></li>
+    <li><a href="#news" class="page-link">News</a></li><li><a href="#join-us" class="page-link">Join Us</a></li><li><a href="/zh/" class="page-link" style="font-weight:600;">中文</a></li>
     
     </ul>
 
@@ -100,7 +120,19 @@
 
     <div class="page-content">
       <div class="wrapper">
-        <h1 id="about">About</h1>
+        <section class="brand-hero" id="brand-hero-en">
+  <div class="brand-kicker">Robotics · Embodied AI · Physical Intelligence</div>
+  <h1>Building robots that can manipulate the real world with human-level dexterity.</h1>
+  <p>My work connects reliable grasping, dexterous manipulation, embodied learning and real-world deployment — from robotic hands and tactile sensing to humanoids, healthcare robotics and AI4Science.</p>
+  <div class="brand-keywords"><span>Robotic Grasping</span><span>Dexterous Manipulation</span><span>Embodied AI</span><span>Physical AI</span></div>
+</section>
+<div class="highlight-strip" aria-label="Research highlights">
+  <div class="highlight-item"><span class="highlight-number">100+</span><span class="highlight-label">Papers</span></div>
+  <div class="highlight-item"><span class="highlight-number">80+</span><span class="highlight-label">Patents</span></div>
+  <div class="highlight-item"><span class="highlight-number">30+</span><span class="highlight-label">Software Copyrights</span></div>
+  <div class="highlight-item"><span class="highlight-number">1,000+</span><span class="highlight-label">HandX Gloves · 2026 Target</span></div>
+</div>
+<h1 id="about">About</h1>
 
 <div class="pull-left" style="width:250px;margin-right:20px;">
   <p><img src="/images/miao.JPG" alt="Miao Li" /></p>
@@ -130,9 +162,19 @@
 .open-positions p{margin:6px 0;line-height:1.5;}
 </style>
 <section class="academic-jump"><h2>Research focus: Dexterous Manipulation & Physical Intelligence</h2><p>From the physical interface to perception, learning and deployment in real robotic systems.</p><div class="academic-jump-grid"><a href="/research/#hand-design"><strong>Dexterous hands & mechanical intelligence</strong><small>Morphology, compliance and tactile integration</small></a><a href="/research/#grasp-planning"><strong>Grasping & contact-rich manipulation</strong><small>Planning, adaptation and force control</small></a><a href="/research/#vla-research"><strong>Embodied learning & VLA</strong><small>Multimodal policies, generalization and safety</small></a><a href="/applications/"><strong>Physical intelligence in practice</strong><small>Humanoids, healthcare, industry and AI4Science</small></a></div></section>
-<section class="open-positions" aria-label="Open positions">
+<section class="featured-projects" id="featured-projects-en">
+  <h2>Featured Projects</h2>
+  <p>Selected systems that connect fundamental manipulation research with real robotic platforms and applications.</p>
+  <div class="project-grid">
+    <a class="project-card" href="/applications/#tianwen-humanoid"><span class="project-index">01 · HUMANOID</span><h3>Tianwen / Yuanyou Humanoid Robots</h3><p>Human-scale platforms for dexterous, autonomous manipulation in real tasks.</p><strong>Explore system →</strong></a>
+    <a class="project-card" href="https://www.handx.cloud/" target="_blank" rel="noopener noreferrer"><span class="project-index">02 · DATA</span><h3>HandX Tactile Data Glove</h3><p>Scalable collection of human motion, interaction and tactile experience for Physical AI.</p><strong>Explore HandX →</strong></a>
+    <a class="project-card" href="/research/#vla-research"><span class="project-index">03 · MODEL</span><h3>Cogito Dexterous Foundation Model</h3><p>Learning contact-rich robot skills from multimodal human and robot experience.</p><strong>Explore research →</strong></a>
+    <a class="project-card" href="/applications/"><span class="project-index">04 · AI4SCIENCE</span><h3>Autonomous Robotic Laboratory</h3><p>Dexterous robotic operation for scientific experiments and future self-driving laboratories.</p><strong>Explore applications →</strong></a>
+  </div>
+</section>
+<section class="open-positions" id="join-us" aria-label="Join us">
   <div class="open-positions-head">
-    <h2><strong>Open Positions</strong></h2>
+    <h2><strong>Join Us</strong></h2>
     <span class="open-positions-badge">Fully Funded</span>
   </div>
   <p>We are recruiting outstanding researchers and students with strong funding support. <strong>More importantly, we are looking for people who are genuinely passionate about robots — people who are curious about how robots work, willing to build and experiment with real systems, and truly believe that robotics can make a meaningful difference in the world.</strong></p>
