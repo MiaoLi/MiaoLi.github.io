@@ -34,7 +34,7 @@
 .highlight-number{display:block;font-size:25px;line-height:1.15;font-weight:700;color:#2f5248}.highlight-label{display:block;margin-top:4px;font-size:10px;line-height:1.4;color:#6b7d77;text-transform:uppercase;letter-spacing:.55px}
 .featured-projects{clear:both;margin:27px 0 31px}.featured-projects h2{font-size:22px;margin:0 0 7px}.featured-projects>p{margin:0 0 14px;color:#5d6c68;font-size:13px;line-height:1.6}
 .project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.project-card{position:relative;display:block;min-height:150px;padding:20px;border:1px solid #dce4e1;background:#fff;text-decoration:none;overflow:hidden}
+.project-card{position:relative;display:block;min-height:250px;padding:0 20px 20px;border:1px solid #dce4e1;background:#fff;text-decoration:none;overflow:hidden}.project-media{height:118px;margin:0 -20px 16px;overflow:hidden;background:#eef2ef;border-bottom:1px solid #e2e7e4}.project-media img{width:100%;height:100%;display:block;object-fit:cover}.project-media img.contain{object-fit:contain;background:#f7f9f7}
 .project-card:after{content:"";position:absolute;width:120px;height:120px;border:1px solid #d7e2dc;border-radius:50%;right:-35px;top:-25px;box-shadow:0 0 0 22px rgba(92,125,110,.035),0 0 0 45px rgba(92,125,110,.02)}
 .project-index{font-size:9px;letter-spacing:1.1px;font-weight:800;color:#9b674b}.project-card h3{position:relative;z-index:1;font-size:18px;margin:20px 0 5px;color:#304d45}.project-card p{position:relative;z-index:1;margin:0;max-width:85%;font-size:11px;line-height:1.55;color:#697974}.project-card strong{position:relative;z-index:1;font-size:9px;color:#8a5a43;text-transform:uppercase;letter-spacing:.7px}
 .research-path .academic-jump-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid #e6e9e8}.research-path .academic-jump-grid a{padding:14px 12px;border-right:1px solid #e6e9e8;border-bottom:0}.research-path .academic-jump-grid a:last-child{border-right:0}.research-step{display:block;font-size:9px;color:#9b674b;letter-spacing:1px;font-weight:800;margin-bottom:5px}.research-path strong{font-size:14px}.research-path small{margin-top:4px}
@@ -138,7 +138,7 @@
   <p><img src="/images/miao.JPG" alt="Miao Li" /></p>
 </div>
 
-<p style="text-align:justify;">My research interests are in robotics, embodied robot learning, machine learning and applied nonlinear control. They encompass robot learning and control, object grasping and manipulation, human-robot interaction, robotic hands and tactile sensing, and neuroscience. Recent work follows three linked research themes: <strong>reliable grasping</strong>, <strong>dexterous manipulation</strong>, and <strong>collaborative robotic systems</strong>. I am particularly interested in the deep connections between the dynamics of intelligent systems and learning algorithms—whether learning from humans or from optimization—which can enable adaptive, efficient and robust control for complex robotic systems. The long-term goal of my research is to enable robots to perform physical skills with a level of dexterity, flexibility and adaptability approaching that of humans, while also finding meaningful real-world applications for robotic grasping and manipulation.</p>
+<p style="text-align:justify;">My research follows one continuous pathway: <strong>Grasp → Manipulate → Learn → Deploy</strong>. We study reliable grasping through planning, tactile perception and adaptive control; dexterous manipulation through hand design, contact-rich interaction and force control; embodied learning through multimodal policies and VLA models; and deployment through humanoid robots, healthcare, industrial automation and AI4Science. The long-term goal is to enable robots to perform physical skills with human-like dexterity, adaptability and reliability in the real world.</p>
 
 <p style="text-align:justify;"><strong>Research and Impact Highlights:</strong> My group's work centers on three questions: <strong>grasp reliably</strong> (grasp planning, tactile perception and adaptive control), <strong>manipulate with skill</strong> (contact-rich dexterous action, imitation learning and embodied AI), and <strong>work together</strong> (human–robot interaction and multi-robot collaboration). Our research has progressed from robotic hands and industrial picking to the <strong>Tianwen / Yuanyou humanoid platforms</strong>. Recent highlights include the <a href="https://news.whu.edu.cn/info/2301/501497.htm"><strong>2026 World Humanoid Robot Games gold medal</strong></a> in autonomous dexterous powder weighing, <a href="https://doi.org/10.1609/aaai.v40i18.38539">AAAI 2026 RGMP</a> on geometric-prior multimodal policy learning, and a contribution to the <a href="https://news.whu.edu.cn/info/1007/484087.htm">2025 Red Dot award-winning dexterous hand</a>. Beyond academia, I co-founded <strong>COBOT Technology in 2016</strong> and founded <strong><a href="https://www.handx.cloud/" target="_blank" rel="noopener noreferrer">HandX Innovation in 2024</a></strong>, connecting robotic manipulation research with industrial automation, tactile data collection, humanoid applications and healthcare robotics.</p>
 
@@ -150,7 +150,7 @@
   <a href="https://lasm.whu.edu.cn/" target="_blank" rel="noopener noreferrer"><strong>LASM Lab</strong></a>
   &nbsp;·&nbsp; <a href="https://scholar.google.com/citations?user=hPQY4voAAAAJ&hl=en"><strong>Google Scholar</strong></a>
   &nbsp;·&nbsp; <a href="https://www.handx.cloud/" target="_blank" rel="noopener noreferrer"><strong>HandX</strong></a>
-  &nbsp;·&nbsp; <a href="/publications/pdf/CV_ML.pdf"><strong>CV</strong></a>
+  &nbsp;·&nbsp; <a href="/cv/"><strong>CV</strong></a>
 </p>
 
 <style>
@@ -166,10 +166,10 @@
   <h2>Featured Projects</h2>
   <p>Selected systems that connect fundamental manipulation research with real robotic platforms and applications.</p>
   <div class="project-grid">
-    <a class="project-card" href="/applications/#tianwen-humanoid"><span class="project-index">01 · HUMANOID</span><h3>Tianwen / Yuanyou Humanoid Robots</h3><p>Human-scale platforms for dexterous, autonomous manipulation in real tasks.</p><strong>Explore system →</strong></a>
-    <a class="project-card" href="https://www.handx.cloud/" target="_blank" rel="noopener noreferrer"><span class="project-index">02 · DATA</span><h3>HandX Tactile Data Glove</h3><p>Scalable collection of human motion, interaction and tactile experience for Physical AI.</p><strong>Explore HandX →</strong></a>
-    <a class="project-card" href="/research/#vla-research"><span class="project-index">03 · MODEL</span><h3>Cogito Dexterous Foundation Model</h3><p>Learning contact-rich robot skills from multimodal human and robot experience.</p><strong>Explore research →</strong></a>
-    <a class="project-card" href="/applications/"><span class="project-index">04 · AI4SCIENCE</span><h3>Autonomous Robotic Laboratory</h3><p>Dexterous robotic operation for scientific experiments and future self-driving laboratories.</p><strong>Explore applications →</strong></a>
+    <a class="project-card" href="/applications/#tianwen-humanoid"><div class="project-media"><img src="https://3g.wuhan.gov.cn/sy/whyw/202502/W020250209563670173443.jpeg" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='/images/softhand.png'" alt="Tianwen humanoid robot"></div><span class="project-index">01 · HUMANOID</span><h3>Tianwen / Yuanyou Humanoid Robots</h3><p>Human-scale platforms for dexterous, autonomous manipulation in real tasks.</p><strong>Explore system →</strong></a>
+    <a class="project-card" href="https://www.handx.cloud/" target="_blank" rel="noopener noreferrer"><div class="project-media"><img src="https://img.jiemian.com/101/original/20260729/import_1785313150454120250010.jpg" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='/images/handx-tactile-demo.svg'" alt="HandX tactile data glove"></div><span class="project-index">02 · DATA</span><h3>HandX Tactile Data Glove</h3><p>Scalable collection of human motion, interaction and tactile experience for Physical AI.</p><strong>Explore HandX →</strong></a>
+    <a class="project-card" href="/research/#vla-research"><div class="project-media"><img class="contain" src="/images/posefusion.png" alt="Multimodal robot learning representation"></div><span class="project-index">03 · MODEL</span><h3>Cogito Dexterous Foundation Model</h3><p>Learning contact-rich robot skills from multimodal human and robot experience.</p><strong>Explore research →</strong></a>
+    <a class="project-card" href="/applications/"><div class="project-media"><img src="/images/robot-shop.JPG" alt="Robotic laboratory and automation system"></div><span class="project-index">04 · AI4SCIENCE</span><h3>Autonomous Robotic Laboratory</h3><p>Dexterous robotic operation for scientific experiments and future self-driving laboratories.</p><strong>Explore applications →</strong></a>
   </div>
 </section>
 <section class="open-positions" id="join-us" aria-label="Join us">
@@ -187,15 +187,8 @@
   <p>Contact: <a href="mailto:limiao712@gmail.com"><strong>limiao712@gmail.com</strong></a></p>
 </section>
 <h2 id="teaching"><strong>Teaching</strong></h2>
-I am teaching several courses for different schools including: Design and Manufacturing, Introduction to Robotics, Robotics.
-<li> HongYi College: Robotics (2023, slides: <a href="/publications/pdf/1-intro-pdf.pdf">[intro]</a>,
-  <a href="/publications/pdf/2-design-pdf.pdf">[design]</a>,
-  <a href="/publications/pdf/3-perception-pdf.pdf">[perception]</a>,
-<a href="/publications/pdf/4-planning-pdf.pdf">[planning-1(sampling-based)]</a>,
-<a href="/publications/pdf/5-planning-2-pdf.pdf">[planning-2(optimization-based)]</a>,
-<a href="/publications/pdf/5-planning-3-pdf.pdf">[planning-3(learning-based)]</a>,
-<a href="/publications/pdf/6-learning-il-pdf.pdf">[imitation learning]</a>)</li>
-
+<p style="line-height:1.7;">Current teaching includes <strong>Robotics</strong>, <strong>Robot Foundation Models &amp; Frontier Advances</strong>, and <strong>Design and Manufacturing</strong>. Course materials and selected lecture notes are available on request or through the linked resources.</p>
+<p style="font-size:13px;"><a href="/publications/pdf/1-intro-pdf.pdf"><strong>Selected robotics teaching materials →</strong></a></p>
 
 <h2 id="news"><strong>News</strong></h2>
 <style>
