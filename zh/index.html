@@ -34,7 +34,7 @@
 .highlight-number{display:block;font-size:25px;line-height:1.15;font-weight:700;color:#2f5248}.highlight-label{display:block;margin-top:4px;font-size:10px;line-height:1.4;color:#6b7d77;text-transform:uppercase;letter-spacing:.55px}
 .featured-projects{clear:both;margin:27px 0 31px}.featured-projects h2{font-size:22px;margin:0 0 7px}.featured-projects>p{margin:0 0 14px;color:#5d6c68;font-size:13px;line-height:1.6}
 .project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.project-card{position:relative;display:block;min-height:150px;padding:20px;border:1px solid #dce4e1;background:#fff;text-decoration:none;overflow:hidden}
+.project-card{position:relative;display:block;min-height:250px;padding:0 20px 20px;border:1px solid #dce4e1;background:#fff;text-decoration:none;overflow:hidden}.project-media{height:118px;margin:0 -20px 16px;overflow:hidden;background:#eef2ef;border-bottom:1px solid #e2e7e4}.project-media img{width:100%;height:100%;display:block;object-fit:cover}.project-media img.contain{object-fit:contain;background:#f7f9f7}
 .project-card:after{content:"";position:absolute;width:120px;height:120px;border:1px solid #d7e2dc;border-radius:50%;right:-35px;top:-25px;box-shadow:0 0 0 22px rgba(92,125,110,.035),0 0 0 45px rgba(92,125,110,.02)}
 .project-index{font-size:9px;letter-spacing:1.1px;font-weight:800;color:#9b674b}.project-card h3{position:relative;z-index:1;font-size:18px;margin:20px 0 5px;color:#304d45}.project-card p{position:relative;z-index:1;margin:0;max-width:85%;font-size:11px;line-height:1.55;color:#697974}.project-card strong{position:relative;z-index:1;font-size:9px;color:#8a5a43;text-transform:uppercase;letter-spacing:.7px}
 .research-path .academic-jump-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid #e6e9e8}.research-path .academic-jump-grid a{padding:14px 12px;border-right:1px solid #e6e9e8;border-bottom:0}.research-path .academic-jump-grid a:last-child{border-right:0}.research-step{display:block;font-size:9px;color:#9b674b;letter-spacing:1px;font-weight:800;margin-bottom:5px}.research-path strong{font-size:14px}.research-path small{margin-top:4px}
@@ -138,7 +138,7 @@
   <p><img src="/images/miao.JPG" alt="李淼" /></p>
 </div>
 
-<p style="text-align:justify;">我的研究主要聚焦于机器人学、具身机器人学习、机器学习与非线性控制，涵盖机器人学习与控制、物体抓取与操作、人机交互、机器人灵巧手与触觉感知等方向。近年来，我们重点围绕三个相互关联的问题展开：<strong>抓得稳</strong>——抓取规划、触觉感知与自适应控制；<strong>干得好</strong>——接触丰富的灵巧操作、模仿学习与具身智能；<strong>合得来</strong>——人机协作与多机器人协同。研究目标是让机器人具备接近人类的灵巧性、适应性与泛化能力，并持续探索机器人抓取与操作在真实产业和社会场景中的新应用。</p>
+<p style="text-align:justify;">我的研究围绕一条连续主线展开：<strong>抓取 → 操作 → 学习 → 部署</strong>。从抓取规划、触觉感知与自适应控制出发，进一步研究灵巧手设计、接触丰富的灵巧操作和力交互，再通过多模态策略与 VLA 模型实现具身学习，最终面向人形机器人、医疗、先进制造与 AI4Science 等真实场景进行系统部署。长期目标是让机器人具备接近人类的灵巧性、适应性与可靠性，并真正进入现实世界完成复杂操作任务。</p>
 
 <p style="text-align:justify;"><strong>研究与成果亮点：</strong>团队的工作已经从机器人灵巧手、工业抓取逐步延伸到<strong>天问 / 远游人形机器人</strong>、VLA 具身模型、触觉数据基础设施和真实产业应用。近期代表性成果包括：在 <a href="https://news.whu.edu.cn/info/2301/501497.htm"><strong>2026 世界人形机器人运动会</strong></a>灵巧手粉末称量项目中获得金牌；提出 <a href="https://doi.org/10.1609/aaai.v40i18.38539">AAAI 2026 RGMP</a> 多模态几何先验操作策略；参与研制的灵巧手获得 <a href="https://news.whu.edu.cn/info/1007/484087.htm">2025 红点设计奖</a>。除学术研究外，我于 2016 年联合创立库柏特机器人，并于 2024 年创立 <strong><a href="https://www.handx.cloud/" target="_blank" rel="noopener noreferrer">HandX Innovation</a></strong>，推动机器人操作研究向工业自动化、触觉数据、人形机器人与医疗机器人等真实应用转化。</p>
 
@@ -150,7 +150,7 @@
   <a href="https://lasm.whu.edu.cn/" target="_blank" rel="noopener noreferrer"><strong>LASM 实验室</strong></a>
   &nbsp;·&nbsp; <a href="https://scholar.google.com/citations?user=hPQY4voAAAAJ&hl=en"><strong>Google Scholar</strong></a>
   &nbsp;·&nbsp; <a href="https://www.handx.cloud/" target="_blank" rel="noopener noreferrer"><strong>HandX</strong></a>
-  &nbsp;·&nbsp; <a href="/publications/pdf/CV_ML.pdf"><strong>个人简历</strong></a>
+  &nbsp;·&nbsp; <a href="/cv/"><strong>个人简历</strong></a>
 </p>
 
 <style>
@@ -171,10 +171,10 @@
   <h2>代表项目</h2>
   <p>把机器人操作基础研究与真实平台、数据、模型和应用连接起来。</p>
   <div class="project-grid">
-    <a class="project-card" href="/applications/#tianwen-humanoid"><span class="project-index">01 · 人形机器人</span><h3>天问 / 远游人形机器人</h3><p>面向真实任务的等比例人形机器人灵巧自主操作平台。</p><strong>查看系统 →</strong></a>
-    <a class="project-card" href="https://www.handx.cloud/" target="_blank" rel="noopener noreferrer"><span class="project-index">02 · 数据</span><h3>HandX 触觉数据手套</h3><p>规模化采集人类动作、交互与触觉经验，为物理 AI 构建产业操作数据。</p><strong>查看 HandX →</strong></a>
-    <a class="project-card" href="/research/#vla-research"><span class="project-index">03 · 模型</span><h3>Cogito 灵巧操作大模型</h3><p>从人类与机器人多模态经验中学习接触丰富的灵巧操作技能。</p><strong>查看研究 →</strong></a>
-    <a class="project-card" href="/applications/"><span class="project-index">04 · AI4SCIENCE</span><h3>自主机器人实验室</h3><p>面向科学实验的灵巧机器人操作与未来自驱动实验室。</p><strong>查看应用 →</strong></a>
+    <a class="project-card" href="/applications/#tianwen-humanoid"><div class="project-media"><img src="https://3g.wuhan.gov.cn/sy/whyw/202502/W020250209563670173443.jpeg" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='/images/softhand.png'" alt="天问人形机器人"></div><span class="project-index">01 · 人形机器人</span><h3>天问 / 远游人形机器人</h3><p>面向真实任务的等比例人形机器人灵巧自主操作平台。</p><strong>查看系统 →</strong></a>
+    <a class="project-card" href="https://www.handx.cloud/" target="_blank" rel="noopener noreferrer"><div class="project-media"><img src="https://img.jiemian.com/101/original/20260729/import_1785313150454120250010.jpg" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='/images/handx-tactile-demo.svg'" alt="HandX 触觉数据手套"></div><span class="project-index">02 · 数据</span><h3>HandX 触觉数据手套</h3><p>规模化采集人类动作、交互与触觉经验，为物理 AI 构建产业操作数据。</p><strong>查看 HandX →</strong></a>
+    <a class="project-card" href="/research/#vla-research"><div class="project-media"><img class="contain" src="/images/posefusion.png" alt="多模态机器人学习表示"></div><span class="project-index">03 · 模型</span><h3>Cogito 灵巧操作大模型</h3><p>从人类与机器人多模态经验中学习接触丰富的灵巧操作技能。</p><strong>查看研究 →</strong></a>
+    <a class="project-card" href="/applications/"><div class="project-media"><img src="/images/robot-shop.JPG" alt="机器人实验与自动化系统"></div><span class="project-index">04 · AI4SCIENCE</span><h3>自主机器人实验室</h3><p>面向科学实验的灵巧机器人操作与未来自驱动实验室。</p><strong>查看应用 →</strong></a>
   </div>
 </section>
 <section class="open-positions" id="join-us" aria-label="加入我们">
@@ -192,15 +192,8 @@
   <p>联系方式： <a href="mailto:limiao712@gmail.com"><strong>limiao712@gmail.com</strong></a></p>
 </section>
 <h2 id="teaching"><strong>教学</strong></h2>
-目前承担多门机器人相关课程，包括《设计与制造》《机器人导论》《机器人学》等。
-<li> 弘毅学堂：《机器人学》（2023，课件： <a href="/publications/pdf/1-intro-pdf.pdf">[导论]</a>,
-  <a href="/publications/pdf/2-design-pdf.pdf">[设计]</a>,
-  <a href="/publications/pdf/3-perception-pdf.pdf">[感知]</a>,
-<a href="/publications/pdf/4-planning-pdf.pdf">[规划1：采样方法]</a>,
-<a href="/publications/pdf/5-planning-2-pdf.pdf">[规划2：优化方法]</a>,
-<a href="/publications/pdf/5-planning-3-pdf.pdf">[规划3：学习方法]</a>,
-<a href="/publications/pdf/6-learning-il-pdf.pdf">[模仿学习]</a>)</li>
-
+<p style="line-height:1.7;">目前主要承担<strong>《机器人学》</strong>、<strong>《机器人基础模型与前沿进展》</strong>、<strong>《设计与制造》</strong>等课程，注重将机器人前沿研究、真实系统实验与产业导师案例融入课堂。</p>
+<p style="font-size:13px;"><a href="/publications/pdf/1-intro-pdf.pdf"><strong>部分机器人课程资料 →</strong></a></p>
 
 <h2 id="news"><strong>最新动态</strong></h2>
 <style>
@@ -267,43 +260,43 @@
 <details class="news-archive">
 <summary>2024–2025 新闻</summary>
 <div class="news-row">
-  <div class="news-text"><span class="news-date">2025-12<span class="news-tag education">教育/span></span>武汉大学机器人学院启用 5 个校企共建数字机器人教学实验室，进一步强化面向实践的机器人教育。 <a href="https://news.whu.edu.cn/info/1013/490457.htm">武汉大学报道</a>.</div>
+  <div class="news-text"><span class="news-date">2025-12<span class="news-tag education">教育</span></span>武汉大学机器人学院启用 5 个校企共建数字机器人教学实验室，进一步强化面向实践的机器人教育。 <a href="https://news.whu.edu.cn/info/1013/490457.htm">武汉大学报道</a>.</div>
   <a class="news-image" href="https://news.whu.edu.cn/info/1013/490457.htm" target="_blank" rel="noopener noreferrer" aria-label="Open source for 2025-12">
     <img class="news-thumb" src="https://news.whu.edu.cn/__local/2/0F/C1/8C85466A7179B621033BDA72A77_BB6CD5B0_30EEF.jpg" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='/images/word-cloud.png'" alt="Thumbnail for 2025-12 news" />
   </a>
 </div>
 <div class="news-row">
-  <div class="news-text"><span class="news-date">2025-10<span class="news-tag award">获奖/span></span><strong>天问人形机器人</strong>项目获得中国国际大学生创新大赛产业命题赛道金奖。 <a href="https://news.whu.edu.cn/info/1007/486627.htm">University report</a>.</div>
+  <div class="news-text"><span class="news-date">2025-10<span class="news-tag award">获奖</span></span><strong>天问人形机器人</strong>项目获得中国国际大学生创新大赛产业命题赛道金奖。 <a href="https://news.whu.edu.cn/info/1007/486627.htm">University report</a>.</div>
   <a class="news-image" href="https://news.whu.edu.cn/info/1007/486627.htm" target="_blank" rel="noopener noreferrer" aria-label="Open source for 2025-10">
     <img class="news-thumb" src="https://news.whu.edu.cn/__local/5/6D/E1/D4F319C448291702880166B9A30_3635B059_7DD2E.jpg" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='/images/softhand.png'" alt="Thumbnail for 2025-10 news" />
   </a>
 </div>
 <div class="news-row">
-  <div class="news-text"><span class="news-date">2025-07<span class="news-tag award">获奖/span></span>武汉大学跨学科团队联合 HandX Innovation 参与研制的<strong>HandX 轻量化灵巧手</strong>获得 <strong>2025 红点产品设计奖</strong>。 <a href="https://www.red-dot.org/zh/project/handx-82863">红点奖页面</a>.</div>
+  <div class="news-text"><span class="news-date">2025-07<span class="news-tag award">获奖</span></span>武汉大学跨学科团队联合 HandX Innovation 参与研制的<strong>HandX 轻量化灵巧手</strong>获得 <strong>2025 红点产品设计奖</strong>。 <a href="https://www.red-dot.org/zh/project/handx-82863">红点奖页面</a>.</div>
   <a class="news-image" href="https://www.red-dot.org/zh/project/handx-82863" target="_blank" rel="noopener noreferrer" aria-label="Open source for 2025-07">
     <img class="news-thumb" src="https://news.whu.edu.cn/__local/C/0B/0B/662B399D111B1946D50E73AA06A_A17BE2E6_4B58C.jpg" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='/images/softhand.png'" alt="Thumbnail for 2025-07 news" />
   </a>
 </div>
 <div class="news-row">
-  <div class="news-text"><span class="news-date">2025-07<span class="news-tag education">教育/span></span><strong>武汉大学机器人学院</strong>正式成立，进一步整合机器人科研、人才培养与产业合作。 <a href="https://news.whu.edu.cn/info/1002/483017.htm">University report</a>.</div>
+  <div class="news-text"><span class="news-date">2025-07<span class="news-tag education">教育</span></span><strong>武汉大学机器人学院</strong>正式成立，进一步整合机器人科研、人才培养与产业合作。 <a href="https://news.whu.edu.cn/info/1002/483017.htm">University report</a>.</div>
   <a class="news-image" href="https://news.whu.edu.cn/info/1002/483017.htm" target="_blank" rel="noopener noreferrer" aria-label="Open source for 2025-07">
     <img class="news-thumb" src="https://news.whu.edu.cn/__local/7/2B/6A/2BD4C454983D570B08492F58FE6_A1A3B280_BA1E0.jpg" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='/images/word-cloud.png'" alt="Thumbnail for 2025-07 news" />
   </a>
 </div>
 <div class="news-row">
-  <div class="news-text"><span class="news-date">2025-02<span class="news-tag demo">演示/span></span>团队研制的<strong>天问人形机器人</strong>在武汉公开亮相，展示握手、工具操作和人机交互等能力。 <a href="https://www.wuhan.gov.cn/sy/whyw/202502/t20250209_2530626.shtml">武汉市政府报道</a>.</div>
+  <div class="news-text"><span class="news-date">2025-02<span class="news-tag demo">演示</span></span>团队研制的<strong>天问人形机器人</strong>在武汉公开亮相，展示握手、工具操作和人机交互等能力。 <a href="https://www.wuhan.gov.cn/sy/whyw/202502/t20250209_2530626.shtml">武汉市政府报道</a>.</div>
   <a class="news-image" href="https://www.wuhan.gov.cn/sy/whyw/202502/t20250209_2530626.shtml" target="_blank" rel="noopener noreferrer" aria-label="Open source for 2025-02">
     <img class="news-thumb" src="https://www.wuhan.gov.cn/sy/whyw/202502/W020250209563670173443.jpeg" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='/images/softhand.png'" alt="Thumbnail for 2025-02 news" />
   </a>
 </div>
 <div class="news-row">
-  <div class="news-text"><span class="news-date">2024-07<span class="news-tag startup">创业/span></span>创立 <strong><a href="https://www.handx.cloud/" target="_blank" rel="noopener noreferrer">HandX Innovation</a></strong>，推动机器人抓取与操作研究向触觉感知、灵巧学习和真实机器人产品转化。</div>
+  <div class="news-text"><span class="news-date">2024-07<span class="news-tag startup">创业</span></span>创立 <strong><a href="https://www.handx.cloud/" target="_blank" rel="noopener noreferrer">HandX Innovation</a></strong>，推动机器人抓取与操作研究向触觉感知、灵巧学习和真实机器人产品转化。</div>
   <a class="news-image" href="https://kjj.wuhan.gov.cn/xwzx_8/kjspxw/202604/t20260409_2750862.html" target="_blank" rel="noopener noreferrer" aria-label="Open source for 2024-07">
     <img class="news-thumb contain" src="https://img.jiemian.com/101/original/20260729/import_1785313150454120250013.jpg" loading="lazy" referrerpolicy="no-referrer" alt="Thumbnail for 2024-07 news" />
   </a>
 </div>
 <div class="news-row">
-  <div class="news-text"><span class="news-date">2024-02<span class="news-tag paper">论文/span></span>论文 <em>Design and Fabrication of a Novel Miniature Magnetic Gripper</em> 被 ICRA 2024 接收。 <a href="https://doi.org/10.1109/ICRA57147.2024.10611688">论文</a>.</div>
+  <div class="news-text"><span class="news-date">2024-02<span class="news-tag paper">论文</span></span>论文 <em>Design and Fabrication of a Novel Miniature Magnetic Gripper</em> 被 ICRA 2024 接收。 <a href="https://doi.org/10.1109/ICRA57147.2024.10611688">论文</a>.</div>
   <a class="news-image" href="https://doi.org/10.1109/ICRA57147.2024.10611688" target="_blank" rel="noopener noreferrer" aria-label="Open source for 2024-02">
     <img class="news-thumb contain" src="/images/news-magnetic-gripper.svg" loading="lazy" referrerpolicy="no-referrer" alt="Thumbnail for 2024-02 news" />
   </a>
@@ -311,55 +304,55 @@
 </details>
 <details class="news-archive news-legacy">
 <summary>更早新闻（2016–2024，英文原文）</summary>
-<p style="text-align:justify;"><strong>2024-01</strong><span class="news-tag workshop">研讨会/span><br />
+<p style="text-align:justify;"><strong>2024-01</strong><span class="news-tag workshop">研讨会</span><br />
 Two of our workshops have been accepted by ICRA 2024.
 
-<p style="text-align:justify;"><strong>2023-10</strong><span class="news-tag talk">报告/span><br />
+<p style="text-align:justify;"><strong>2023-10</strong><span class="news-tag talk">报告</span><br />
 I was invited to give a talk at IROS workshop of Robotics and AI for future factory (<a href="/publications/pdf/Miao_Talk_WS_1001_pdf.pdf">Robust Robotic Grasping-From Hundreds to Millions</a>)
-<p style="text-align:justify;"><strong>2023-09</strong><span class="news-tag talk">报告/span><br />
+<p style="text-align:justify;"><strong>2023-09</strong><span class="news-tag talk">报告</span><br />
 I was invited to give a talk at 2023 Intel China Academic Excellence Program (Deep Imitation Learning for Robotic Grasping)
 
-<p style="text-align:justify;"><strong>2023-09</strong><span class="news-tag submission">投稿/span><br />
+<p style="text-align:justify;"><strong>2023-09</strong><span class="news-tag submission">投稿</span><br />
 We have submitted three papers and two workshop proposals to ICRA 2024
 
-<p style="text-align:justify;"><strong>2023-09</strong><span class="news-tag service">学术服务/span><br />
+<p style="text-align:justify;"><strong>2023-09</strong><span class="news-tag service">学术服务</span><br />
 I am severed as an AE for ICRA 2014
 
 <p style="text-align:justify;"><strong>2023-09</strong><span class="news-tag education">TEACHING</span><br />
 This new semester I will teach a new course on robotics for HongYi Honor College  
 
-<p style="text-align:justify;"><strong>2022-09</strong><span class="news-tag submission">投稿/span><br />
+<p style="text-align:justify;"><strong>2022-09</strong><span class="news-tag submission">投稿</span><br />
 We have submitted three papers to ICRA 2023
-<p style="text-align:justify;"><strong>2022-09</strong><span class="news-tag award">获奖/span><br />
+<p style="text-align:justify;"><strong>2022-09</strong><span class="news-tag award">获奖</span><br />
 Our paper "Robot Learning to Search Objects in Cluttered Environments Using Maximum Information-based Method" has been nominated as the Finalist of Best Paper Award in IEEE CYBER 2022.
-<p style="text-align:justify;"><strong>2022-09</strong><span class="news-tag paper">论文/span><br />
+<p style="text-align:justify;"><strong>2022-09</strong><span class="news-tag paper">论文</span><br />
 Our paper "A biomimetic tactile palm for robotic object manipulation" has been accepted by RAL.
 
-<p style="text-align:justify;"><strong>2021-08</strong><span class="news-tag award">获奖/span><br />
+<p style="text-align:justify;"><strong>2021-08</strong><span class="news-tag award">获奖</span><br />
 Our paper "Learning Robotic Ultrasound Scanning Skills via Human Demonstrations and Guided Explorations" has been nominated as the Finalist of T.J. Tarn Best Paper Award in ROBIO 2021.
 
-<p style="text-align:justify;"><strong>2021-08</strong><span class="news-tag education">教育/span><br />
+<p style="text-align:justify;"><strong>2021-08</strong><span class="news-tag education">教育</span><br />
 I am happy to be selected as the Academia Supervisor of HongYi Honor College of Wuhan University, China
 
-<p style="text-align:justify;"><strong>2020-10</strong><span class="news-tag award">获奖/span><br />
+<p style="text-align:justify;"><strong>2020-10</strong><span class="news-tag award">获奖</span><br />
 I am awarded with the Innovation and Entrepreneurship Talents Award, China.(10 persons per year in China)
 
-<p style="text-align:justify;"><strong>2020-08</strong><span class="news-tag award">获奖/span><br />
+<p style="text-align:justify;"><strong>2020-08</strong><span class="news-tag award">获奖</span><br />
 Our work on the robotic ultrasound system has won the second prize in Robot Innovation Design Competition for Chinese Graduate.
 
-<p style="text-align:justify;"><strong>2019-05</strong><span class="news-tag award">获奖/span><br />
+<p style="text-align:justify;"><strong>2019-05</strong><span class="news-tag award">获奖</span><br />
 I am awarded with the Hubei May 1st labor medal, Hubei Province.
 
-<p style="text-align:justify;"><strong>2018-10</strong><span class="news-tag award">获奖/span><br />
+<p style="text-align:justify;"><strong>2018-10</strong><span class="news-tag award">获奖</span><br />
 We just won the Best Paper Award in The 11th International Workshop on Human-Friendly Robotics.
 
-<p style="text-align:justify;"><strong>2018-04</strong><span class="news-tag workshop">研讨会/span><br />
+<p style="text-align:justify;"><strong>2018-04</strong><span class="news-tag workshop">研讨会</span><br />
 Our workshop submitted to IROS 2018 has been accepted from 84 proposals. Examining Sensing Modalities for Robust and Dexterous Object Manipulation, organized by Kaiyu Hang, Hao Ding, Miao Li, Danica Kragic and Aaron Dollar.
-<p><strong>2018-02</strong><span class="news-tag submission">投稿/span><br />
+<p><strong>2018-02</strong><span class="news-tag submission">投稿</span><br />
 Our paper on 'learning force-based skills from human demonstration' was submitted to IROS 2018.
-<p><strong>2017-05</strong><span class="news-tag service">学术服务/span><br />
+<p><strong>2017-05</strong><span class="news-tag service">学术服务</span><br />
 I will serve as a Guest Editor for Special Issue on Robotics &amp; Automation Magazine, 2017 - Human-robot collaboration for production environments.
-<p><strong>2017-02</strong><span class="news-tag workshop">研讨会/span><br />
+<p><strong>2017-02</strong><span class="news-tag workshop">研讨会</span><br />
 Our workshop proposal Sensor-Based Object Manipulation for Collaborative Assembly at ICRA (Singapore, 2017) has been accepted!
 <p><strong>2017-01</strong><span class="news-tag service">VISIT</span><br />
  Visiting Researcher at Human-Centered Robotics Laboratory (Prof. Kenji Tahara), Kyushu University, Japan
@@ -367,7 +360,7 @@ Our workshop proposal Sensor-Based Object Manipulation for Collaborative Assembl
 <p><strong>2016-12</strong><span class="news-tag education">POSITION</span><br />
 I started as an associate professor at Wuhan University, working on Learning Algorithms for Soft Manipulations.</p>
 
-<p style="text-align:justify;"><strong>2016-07</strong><span class="news-tag startup">创业/span><br />
+<p style="text-align:justify;"><strong>2016-07</strong><span class="news-tag startup">创业</span><br />
 I started as a founder of a startup based in China-<a href="http://www.cobotsys.com/">COBOT Technology</a>, working on intelligent operation system for industrial robots.</p>
 
 </details>
