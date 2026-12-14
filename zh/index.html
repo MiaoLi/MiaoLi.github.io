@@ -41,6 +41,18 @@
 #join-us{scroll-margin-top:24px}
 @media(max-width:760px){.brand-hero{padding:24px 20px}.brand-hero h1{font-size:27px}.highlight-strip{grid-template-columns:repeat(2,1fr)}.highlight-item:nth-child(2){border-right:0}.highlight-item:nth-child(-n+2){border-bottom:1px solid #e3e8e6}.project-grid{grid-template-columns:1fr}.research-path .academic-jump-grid{grid-template-columns:1fr}.research-path .academic-jump-grid a{border-right:0;border-bottom:1px solid #e6e9e8}}
 </style>
+
+<style id="homepage-refine-20261214">
+.signature-flow{clear:both;margin:22px 0 30px;padding:21px 20px;border:1px solid #dfe6e2;background:#fbfcfb}
+.signature-flow-title{font-size:10px;letter-spacing:1.4px;font-weight:800;color:#8f644f;text-transform:uppercase;margin-bottom:13px}
+.signature-flow-grid{display:grid;grid-template-columns:1fr 34px 1.15fr 34px 1fr 34px 1.15fr;align-items:center;gap:6px}
+.signature-node{min-height:82px;padding:13px 12px;background:#fff;border:1px solid #dbe3df;display:flex;flex-direction:column;justify-content:center}
+.signature-node strong{font-size:13px;color:#304d45}.signature-node small{display:block;margin-top:5px;color:#6d7d77;font-size:9px;line-height:1.45}
+.signature-arrow{text-align:center;color:#9f6b51;font-size:20px}
+.project-metric{display:inline-block;margin:10px 0 2px;padding:3px 7px;border-radius:999px;background:#eef4f0;color:#31594c;font-size:9px;font-weight:800;letter-spacing:.35px;position:relative;z-index:1}
+.about-compact{font-size:14px;line-height:1.75}
+@media(max-width:760px){.signature-flow-grid{grid-template-columns:1fr}.signature-arrow{transform:rotate(90deg)}.signature-node{min-height:0}}
+</style>
 </head>
 
 
@@ -69,12 +81,12 @@
 
     
     
-     <li><a href="/research/" class="page-link">研究（英文）</a>
+     <li><a href="/zh/research/" class="page-link">研究</a>
     
     </li>
     
     
-     <li><a href="/publications/" class="page-link">论文（英文）</a>
+     <li><a href="/zh/publications/" class="page-link">代表成果</a>
     
     </li>
     
@@ -129,9 +141,18 @@
 <div class="highlight-strip" aria-label="研究亮点">
   <div class="highlight-item"><span class="highlight-number">100+</span><span class="highlight-label">论文</span></div>
   <div class="highlight-item"><span class="highlight-number">80+</span><span class="highlight-label">专利</span></div>
-  <div class="highlight-item"><span class="highlight-number">30+</span><span class="highlight-label">软件著作权</span></div>
-  <div class="highlight-item"><span class="highlight-number">1,000+</span><span class="highlight-label">2026 HandX 手套目标</span></div>
+  <div class="highlight-item"><span class="highlight-number">Humanoid</span><span class="highlight-label">灵巧机器人系统</span></div>
+  <div class="highlight-item"><span class="highlight-number">Physical AI</span><span class="highlight-label">数据 → 模型 → 部署</span></div>
 </div>
+<section class="signature-flow" id="signature-flow-zh">
+  <div class="signature-flow-title">研究主线 · 人类操作经验 → 物理 AI</div>
+  <div class="signature-flow-grid">
+    <div class="signature-node"><strong>人类操作</strong><small>真实任务中的自然操作经验</small></div><div class="signature-arrow">→</div>
+    <div class="signature-node"><strong>视觉 + 动作 + 触觉</strong><small>HandX 多模态产业操作数据</small></div><div class="signature-arrow">→</div>
+    <div class="signature-node"><strong>Cogito</strong><small>灵巧操作基础模型</small></div><div class="signature-arrow">→</div>
+    <div class="signature-node"><strong>机器人技能</strong><small>人形 · 医疗 · 工业 · AI4Science</small></div>
+  </div>
+</section>
 <h1 id="about">个人简介</h1>
 
 <div class="pull-left" style="width:250px;margin-right:20px;">
@@ -140,7 +161,7 @@
 
 <p style="text-align:justify;">我的研究围绕一条连续主线展开：<strong>抓取 → 操作 → 学习 → 部署</strong>。从抓取规划、触觉感知与自适应控制出发，进一步研究灵巧手设计、接触丰富的灵巧操作和力交互，再通过多模态策略与 VLA 模型实现具身学习，最终面向人形机器人、医疗、先进制造与 AI4Science 等真实场景进行系统部署。长期目标是让机器人具备接近人类的灵巧性、适应性与可靠性，并真正进入现实世界完成复杂操作任务。</p>
 
-<p style="text-align:justify;"><strong>研究与成果亮点：</strong>团队的工作已经从机器人灵巧手、工业抓取逐步延伸到<strong>天问 / 远游人形机器人</strong>、VLA 具身模型、触觉数据基础设施和真实产业应用。近期代表性成果包括：在 <a href="https://news.whu.edu.cn/info/2301/501497.htm"><strong>2026 世界人形机器人运动会</strong></a>灵巧手粉末称量项目中获得金牌；提出 <a href="https://doi.org/10.1609/aaai.v40i18.38539">AAAI 2026 RGMP</a> 多模态几何先验操作策略；参与研制的灵巧手获得 <a href="https://news.whu.edu.cn/info/1007/484087.htm">2025 红点设计奖</a>。除学术研究外，我于 2016 年联合创立库柏特机器人，并于 2024 年创立 <strong><a href="https://www.handx.cloud/" target="_blank" rel="noopener noreferrer">HandX Innovation</a></strong>，推动机器人操作研究向工业自动化、触觉数据、人形机器人与医疗机器人等真实应用转化。</p>
+<p class="about-compact"><strong>科研转化：</strong>团队工作已从灵巧手、工业抓取逐步延伸到天问 / 远游人形机器人、触觉数据基础设施和具身基础模型。我于 2016 年联合创立库柏特机器人，并于 2024 年创立 <a href="https://www.handx.cloud/" target="_blank" rel="noopener noreferrer"><strong>HandX Innovation</strong></a>，持续推动机器人操作研究进入产业与医疗等真实场景。</p>
 
 <p style="text-align:justify;"><strong>个人经历：</strong>我现任<strong>武汉大学机器人学院教授、博士生导师</strong>。博士毕业于瑞士洛桑联邦理工学院（EPFL）学习算法与系统实验室（LASA），师从 Aude Billard 教授，研究从人类到机器人的动态抓取自适应。在此之前就读于华中科技大学。长期从事机器人抓取、灵巧操作和具身智能研究，并持续推动科研成果在工业与医疗场景中的应用。</p>
 
@@ -171,10 +192,10 @@
   <h2>代表项目</h2>
   <p>把机器人操作基础研究与真实平台、数据、模型和应用连接起来。</p>
   <div class="project-grid">
-    <a class="project-card" href="/applications/#tianwen-humanoid"><div class="project-media"><img src="https://3g.wuhan.gov.cn/sy/whyw/202502/W020250209563670173443.jpeg" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='/images/softhand.png'" alt="天问人形机器人"></div><span class="project-index">01 · 人形机器人</span><h3>天问 / 远游人形机器人</h3><p>面向真实任务的等比例人形机器人灵巧自主操作平台。</p><strong>查看系统 →</strong></a>
-    <a class="project-card" href="https://www.handx.cloud/" target="_blank" rel="noopener noreferrer"><div class="project-media"><img src="https://img.jiemian.com/101/original/20260729/import_1785313150454120250010.jpg" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='/images/handx-tactile-demo.svg'" alt="HandX 触觉数据手套"></div><span class="project-index">02 · 数据</span><h3>HandX 触觉数据手套</h3><p>规模化采集人类动作、交互与触觉经验，为物理 AI 构建产业操作数据。</p><strong>查看 HandX →</strong></a>
-    <a class="project-card" href="/research/#vla-research"><div class="project-media"><img class="contain" src="/images/posefusion.png" alt="多模态机器人学习表示"></div><span class="project-index">03 · 模型</span><h3>Cogito 灵巧操作大模型</h3><p>从人类与机器人多模态经验中学习接触丰富的灵巧操作技能。</p><strong>查看研究 →</strong></a>
-    <a class="project-card" href="/applications/"><div class="project-media"><img src="/images/robot-shop.JPG" alt="机器人实验与自动化系统"></div><span class="project-index">04 · AI4SCIENCE</span><h3>自主机器人实验室</h3><p>面向科学实验的灵巧机器人操作与未来自驱动实验室。</p><strong>查看应用 →</strong></a>
+    <a class="project-card" href="/applications/#tianwen-humanoid"><div class="project-media"><img src="https://3g.wuhan.gov.cn/sy/whyw/202502/W020250209563670173443.jpeg" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='/images/softhand.png'" alt="天问人形机器人"></div><span class="project-index">01 · 人形机器人</span><span class="project-metric">真实世界灵巧操作</span><h3>天问 / 远游人形机器人</h3><p>面向真实任务的等比例人形机器人灵巧自主操作平台。</p><strong>查看系统 →</strong></a>
+    <a class="project-card" href="https://www.handx.cloud/" target="_blank" rel="noopener noreferrer"><div class="project-media"><img src="https://img.jiemian.com/101/original/20260729/import_1785313150454120250010.jpg" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='/images/handx-tactile-demo.svg'" alt="HandX 触觉数据手套"></div><span class="project-index">02 · 数据</span><span class="project-metric">45 → 800 触觉点</span><h3>HandX 触觉数据手套</h3><p>规模化采集人类动作、交互与触觉经验，为物理 AI 构建产业操作数据。</p><strong>查看 HandX →</strong></a>
+    <a class="project-card" href="/research/#vla-research"><div class="project-media"><img class="contain" src="/images/posefusion.png" alt="多模态机器人学习表示"></div><span class="project-index">03 · 模型</span><span class="project-metric">多模态接触学习</span><h3>Cogito 灵巧操作大模型</h3><p>从人类与机器人多模态经验中学习接触丰富的灵巧操作技能。</p><strong>查看研究 →</strong></a>
+    <a class="project-card" href="/applications/"><div class="project-media"><img src="/images/robot-shop.JPG" alt="机器人实验与自动化系统"></div><span class="project-index">04 · AI4SCIENCE</span><span class="project-metric">自驱动实验室</span><h3>自主机器人实验室</h3><p>面向科学实验的灵巧机器人操作与未来自驱动实验室。</p><strong>查看应用 →</strong></a>
   </div>
 </section>
 <section class="open-positions" id="join-us" aria-label="加入我们">
@@ -228,6 +249,9 @@
 }
 </style>
 <div class="academic-tools" id="news-filter" aria-label="News filter"><button type="button" data-news="all" aria-pressed="true">全部</button><button type="button" data-news="paper" aria-pressed="false">论文</button><button type="button" data-news="talk" aria-pressed="false">报告</button><button type="button" data-news="product" aria-pressed="false">产品</button><button type="button" data-news="award" aria-pressed="false">获奖</button><button type="button" data-news="application" aria-pressed="false">应用</button><button type="button" data-news="media" aria-pressed="false">媒体</button></div><div class="news-current">
+<div class="news-row"><div class="news-text"><span class="news-date">2026-12-18<span class="news-tag talk">即将报告</span></span><strong>CCF 技术前线第190期“千行百业一双手”。</strong> 将在武汉作题为<strong>《触觉感知：具身智能的底层基石与发展路径》</strong>的报告，围绕触觉感知、物理交互数据及其对具身智能与 Physical AI 的价值展开讨论。 <a href="https://www.ccf.org.cn/Focus/2026-12-11/956918.shtml" target="_blank" rel="noopener noreferrer">CCF 官方议程</a>。</div>
+  <a class="news-image" href="https://www.ccf.org.cn/Focus/2026-12-11/956918.shtml" target="_blank" rel="noopener noreferrer" aria-label="打开 CCF 技术前线活动页面"><img class="news-thumb contain" src="/images/handx-tactile-demo.svg" loading="lazy" alt="触觉感知与具身智能"></a>
+</div>
 <div class="news-row"><div class="news-text"><span class="news-date">2026-11-24<span class="news-tag application">应用</span></span><strong>《长江日报》报道 HandX 产业操作数据采集进展。</strong>截至 11 月 20 日，约 1000 双 HandX 触觉手套已由一线产业工人用于采集手部操作力与动作数据；报道同时介绍了 HandX 成为考泰斯供应商，以及海尔将触觉手套采购纳入计划等进展。<a href="https://news.cjn.cn/whpd/yw_19947/202611/t5362186.htm" target="_blank" rel="noopener noreferrer">查看报道</a>。</div>
   <a class="news-image" href="https://news.cjn.cn/whpd/yw_19947/202611/t5362186.htm" target="_blank" rel="noopener noreferrer"><img class="news-thumb" src="/images/news-handx-industrial-data-20261124.svg" style="object-position:center 70%;" loading="lazy" alt="HandX 产业操作数据采集" /></a>
 </div>
