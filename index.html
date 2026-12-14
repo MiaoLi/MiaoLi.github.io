@@ -41,6 +41,18 @@
 #join-us{scroll-margin-top:24px}
 @media(max-width:760px){.brand-hero{padding:24px 20px}.brand-hero h1{font-size:27px}.highlight-strip{grid-template-columns:repeat(2,1fr)}.highlight-item:nth-child(2){border-right:0}.highlight-item:nth-child(-n+2){border-bottom:1px solid #e3e8e6}.project-grid{grid-template-columns:1fr}.research-path .academic-jump-grid{grid-template-columns:1fr}.research-path .academic-jump-grid a{border-right:0;border-bottom:1px solid #e6e9e8}}
 </style>
+
+<style id="homepage-refine-20261214">
+.signature-flow{clear:both;margin:22px 0 30px;padding:21px 20px;border:1px solid #dfe6e2;background:#fbfcfb}
+.signature-flow-title{font-size:10px;letter-spacing:1.4px;font-weight:800;color:#8f644f;text-transform:uppercase;margin-bottom:13px}
+.signature-flow-grid{display:grid;grid-template-columns:1fr 34px 1.15fr 34px 1fr 34px 1.15fr;align-items:center;gap:6px}
+.signature-node{min-height:82px;padding:13px 12px;background:#fff;border:1px solid #dbe3df;display:flex;flex-direction:column;justify-content:center}
+.signature-node strong{font-size:13px;color:#304d45}.signature-node small{display:block;margin-top:5px;color:#6d7d77;font-size:9px;line-height:1.45}
+.signature-arrow{text-align:center;color:#9f6b51;font-size:20px}
+.project-metric{display:inline-block;margin:10px 0 2px;padding:3px 7px;border-radius:999px;background:#eef4f0;color:#31594c;font-size:9px;font-weight:800;letter-spacing:.35px;position:relative;z-index:1}
+.about-compact{font-size:14px;line-height:1.75}
+@media(max-width:760px){.signature-flow-grid{grid-template-columns:1fr}.signature-arrow{transform:rotate(90deg)}.signature-node{min-height:0}}
+</style>
 </head>
 
 
@@ -129,9 +141,18 @@
 <div class="highlight-strip" aria-label="Research highlights">
   <div class="highlight-item"><span class="highlight-number">100+</span><span class="highlight-label">Papers</span></div>
   <div class="highlight-item"><span class="highlight-number">80+</span><span class="highlight-label">Patents</span></div>
-  <div class="highlight-item"><span class="highlight-number">30+</span><span class="highlight-label">Software Copyrights</span></div>
-  <div class="highlight-item"><span class="highlight-number">1,000+</span><span class="highlight-label">HandX Gloves · 2026 Target</span></div>
+  <div class="highlight-item"><span class="highlight-number">Humanoid</span><span class="highlight-label">Dexterous Robot Systems</span></div>
+  <div class="highlight-item"><span class="highlight-number">Physical AI</span><span class="highlight-label">Data → Model → Deployment</span></div>
 </div>
+<section class="signature-flow" id="signature-flow-en">
+  <div class="signature-flow-title">Research signature · Human Experience → Physical AI</div>
+  <div class="signature-flow-grid">
+    <div class="signature-node"><strong>Human Operation</strong><small>Natural manipulation in real tasks</small></div><div class="signature-arrow">→</div>
+    <div class="signature-node"><strong>Vision + Motion + Touch</strong><small>HandX multimodal operation data</small></div><div class="signature-arrow">→</div>
+    <div class="signature-node"><strong>Cogito</strong><small>Dexterous foundation model</small></div><div class="signature-arrow">→</div>
+    <div class="signature-node"><strong>Robot Skill</strong><small>Humanoids · Healthcare · Industry · AI4Science</small></div>
+  </div>
+</section>
 <h1 id="about">About</h1>
 
 <div class="pull-left" style="width:250px;margin-right:20px;">
@@ -140,7 +161,7 @@
 
 <p style="text-align:justify;">My research follows one continuous pathway: <strong>Grasp → Manipulate → Learn → Deploy</strong>. We study reliable grasping through planning, tactile perception and adaptive control; dexterous manipulation through hand design, contact-rich interaction and force control; embodied learning through multimodal policies and VLA models; and deployment through humanoid robots, healthcare, industrial automation and AI4Science. The long-term goal is to enable robots to perform physical skills with human-like dexterity, adaptability and reliability in the real world.</p>
 
-<p style="text-align:justify;"><strong>Research and Impact Highlights:</strong> My group's work centers on three questions: <strong>grasp reliably</strong> (grasp planning, tactile perception and adaptive control), <strong>manipulate with skill</strong> (contact-rich dexterous action, imitation learning and embodied AI), and <strong>work together</strong> (human–robot interaction and multi-robot collaboration). Our research has progressed from robotic hands and industrial picking to the <strong>Tianwen / Yuanyou humanoid platforms</strong>. Recent highlights include the <a href="https://news.whu.edu.cn/info/2301/501497.htm"><strong>2026 World Humanoid Robot Games gold medal</strong></a> in autonomous dexterous powder weighing, <a href="https://doi.org/10.1609/aaai.v40i18.38539">AAAI 2026 RGMP</a> on geometric-prior multimodal policy learning, and a contribution to the <a href="https://news.whu.edu.cn/info/1007/484087.htm">2025 Red Dot award-winning dexterous hand</a>. Beyond academia, I co-founded <strong>COBOT Technology in 2016</strong> and founded <strong><a href="https://www.handx.cloud/" target="_blank" rel="noopener noreferrer">HandX Innovation in 2024</a></strong>, connecting robotic manipulation research with industrial automation, tactile data collection, humanoid applications and healthcare robotics.</p>
+<p class="about-compact"><strong>Research translation:</strong> Our work has progressed from robotic hands and industrial picking to Tianwen / Yuanyou humanoids, tactile data infrastructure and embodied foundation models. I co-founded COBOT Technology in 2016 and founded <a href="https://www.handx.cloud/" target="_blank" rel="noopener noreferrer"><strong>HandX Innovation</strong></a> in 2024 to connect robot manipulation research with real-world deployment.</p>
 
 <p style="text-align:justify;"><strong>Short Bio:</strong> I am a professor in the <strong>School of Robotics at Wuhan University</strong>. I received my doctoral training at the <a href="https://www.epfl.ch/labs/lasa/" target="_blank" rel="noopener noreferrer">Learning Algorithms and Systems Laboratory (LASA)</a> at EPFL, Switzerland, working with Professor Aude Billard on dynamic grasp adaptation from humans to robots. Before that, I studied at Huazhong University of Science and Technology. My work has long focused on robotic grasping, dexterous manipulation and embodied intelligence, with continued efforts to translate research into practical systems for industry and healthcare.</p>
 
@@ -161,15 +182,14 @@
 .position-list{margin:8px 0 6px;padding-left:20px;line-height:1.65;}
 .open-positions p{margin:6px 0;line-height:1.5;}
 </style>
-<section class="academic-jump"><h2>Research focus: Dexterous Manipulation & Physical Intelligence</h2><p>From the physical interface to perception, learning and deployment in real robotic systems.</p><div class="academic-jump-grid"><a href="/research/#hand-design"><strong>Dexterous hands & mechanical intelligence</strong><small>Morphology, compliance and tactile integration</small></a><a href="/research/#grasp-planning"><strong>Grasping & contact-rich manipulation</strong><small>Planning, adaptation and force control</small></a><a href="/research/#vla-research"><strong>Embodied learning & VLA</strong><small>Multimodal policies, generalization and safety</small></a><a href="/applications/"><strong>Physical intelligence in practice</strong><small>Humanoids, healthcare, industry and AI4Science</small></a></div></section>
 <section class="featured-projects" id="featured-projects-en">
   <h2>Featured Projects</h2>
   <p>Selected systems that connect fundamental manipulation research with real robotic platforms and applications.</p>
   <div class="project-grid">
-    <a class="project-card" href="/applications/#tianwen-humanoid"><div class="project-media"><img src="https://3g.wuhan.gov.cn/sy/whyw/202502/W020250209563670173443.jpeg" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='/images/softhand.png'" alt="Tianwen humanoid robot"></div><span class="project-index">01 · HUMANOID</span><h3>Tianwen / Yuanyou Humanoid Robots</h3><p>Human-scale platforms for dexterous, autonomous manipulation in real tasks.</p><strong>Explore system →</strong></a>
-    <a class="project-card" href="https://www.handx.cloud/" target="_blank" rel="noopener noreferrer"><div class="project-media"><img src="https://img.jiemian.com/101/original/20260729/import_1785313150454120250010.jpg" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='/images/handx-tactile-demo.svg'" alt="HandX tactile data glove"></div><span class="project-index">02 · DATA</span><h3>HandX Tactile Data Glove</h3><p>Scalable collection of human motion, interaction and tactile experience for Physical AI.</p><strong>Explore HandX →</strong></a>
-    <a class="project-card" href="/research/#vla-research"><div class="project-media"><img class="contain" src="/images/posefusion.png" alt="Multimodal robot learning representation"></div><span class="project-index">03 · MODEL</span><h3>Cogito Dexterous Foundation Model</h3><p>Learning contact-rich robot skills from multimodal human and robot experience.</p><strong>Explore research →</strong></a>
-    <a class="project-card" href="/applications/"><div class="project-media"><img src="/images/robot-shop.JPG" alt="Robotic laboratory and automation system"></div><span class="project-index">04 · AI4SCIENCE</span><h3>Autonomous Robotic Laboratory</h3><p>Dexterous robotic operation for scientific experiments and future self-driving laboratories.</p><strong>Explore applications →</strong></a>
+    <a class="project-card" href="/applications/#tianwen-humanoid"><div class="project-media"><img src="https://3g.wuhan.gov.cn/sy/whyw/202502/W020250209563670173443.jpeg" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='/images/softhand.png'" alt="Tianwen humanoid robot"></div><span class="project-index">01 · HUMANOID</span><span class="project-metric">REAL-WORLD DEXTERITY</span><h3>Tianwen / Yuanyou Humanoid Robots</h3><p>Human-scale platforms for dexterous, autonomous manipulation in real tasks.</p><strong>Explore system →</strong></a>
+    <a class="project-card" href="https://www.handx.cloud/" target="_blank" rel="noopener noreferrer"><div class="project-media"><img src="https://img.jiemian.com/101/original/20260729/import_1785313150454120250010.jpg" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='/images/handx-tactile-demo.svg'" alt="HandX tactile data glove"></div><span class="project-index">02 · DATA</span><span class="project-metric">45 → 800 TACTILE POINTS</span><h3>HandX Tactile Data Glove</h3><p>Scalable collection of human motion, interaction and tactile experience for Physical AI.</p><strong>Explore HandX →</strong></a>
+    <a class="project-card" href="/research/#vla-research"><div class="project-media"><img class="contain" src="/images/posefusion.png" alt="Multimodal robot learning representation"></div><span class="project-index">03 · MODEL</span><span class="project-metric">MULTIMODAL CONTACT LEARNING</span><h3>Cogito Dexterous Foundation Model</h3><p>Learning contact-rich robot skills from multimodal human and robot experience.</p><strong>Explore research →</strong></a>
+    <a class="project-card" href="/applications/"><div class="project-media"><img src="/images/robot-shop.JPG" alt="Robotic laboratory and automation system"></div><span class="project-index">04 · AI4SCIENCE</span><span class="project-metric">SELF-DRIVING LAB</span><h3>Autonomous Robotic Laboratory</h3><p>Dexterous robotic operation for scientific experiments and future self-driving laboratories.</p><strong>Explore applications →</strong></a>
   </div>
 </section>
 <section class="open-positions" id="join-us" aria-label="Join us">
@@ -223,6 +243,9 @@
 }
 </style>
 <div class="academic-tools" id="news-filter" aria-label="News filter"><button type="button" data-news="all" aria-pressed="true">All</button><button type="button" data-news="paper" aria-pressed="false">Papers</button><button type="button" data-news="talk" aria-pressed="false">Talks</button><button type="button" data-news="product" aria-pressed="false">Products</button><button type="button" data-news="award" aria-pressed="false">Awards</button><button type="button" data-news="application" aria-pressed="false">Applications</button><button type="button" data-news="media" aria-pressed="false">Media</button></div><div class="news-current">
+<div class="news-row"><div class="news-text"><span class="news-date">2026-12-18<span class="news-tag talk">UPCOMING TALK</span></span><strong>CCF Technology Frontier #190: “One Pair of Hands for Every Industry.”</strong> I will give a talk in Wuhan on <em>Tactile Perception: A Foundation and Development Path for Embodied Intelligence</em>, discussing tactile sensing, physical-interaction data and their role in embodied intelligence and Physical AI. <a href="https://www.ccf.org.cn/Focus/2026-12-11/956918.shtml" target="_blank" rel="noopener noreferrer">CCF event page</a>.</div>
+  <a class="news-image" href="https://www.ccf.org.cn/Focus/2026-12-11/956918.shtml" target="_blank" rel="noopener noreferrer" aria-label="Open CCF Technology Frontier event page"><img class="news-thumb contain" src="/images/handx-tactile-demo.svg" loading="lazy" alt="Tactile perception and embodied intelligence"></a>
+</div>
 <div class="news-row"><div class="news-text"><span class="news-date">2026-11-24<span class="news-tag application">APPLICATION</span></span><strong>HandX industrial data collection was featured by Changjiang Daily.</strong> The report described 1,000 pairs of HandX gloves being used by frontline industrial workers to collect hand-operation force and motion data as of 20 November. It also highlighted HandX becoming a supplier to Kautex and Haier putting glove procurement on its agenda. <a href="https://news.cjn.cn/whpd/yw_19947/202611/t5362186.htm" target="_blank" rel="noopener noreferrer">Changjiang Daily report</a>.</div>
   <a class="news-image" href="https://news.cjn.cn/whpd/yw_19947/202611/t5362186.htm" target="_blank" rel="noopener noreferrer" aria-label="Open Changjiang Daily HandX industrial data collection report">
     <img class="news-thumb" src="/images/news-handx-industrial-data-20261124.svg" style="object-position:center 70%;" loading="lazy" alt="Operator wearing red HandX tactile gloves and a head-mounted device for operation data collection; photo by Changjiang Daily" />
