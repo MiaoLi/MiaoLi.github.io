@@ -4,16 +4,26 @@
 <link rel="stylesheet" href="/css/main.css">
 <style>
 body{background:#fbfaf7}.wrap{max-width:1040px;margin:auto;padding:38px 24px 72px;color:#29423b;line-height:1.75}.top{display:flex;justify-content:space-between;gap:16px;align-items:center;margin-bottom:24px;font-size:13px}
-.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:center;padding:30px;border:1px solid #dfe6e2;background:linear-gradient(135deg,#f8faf8,#eef3ef)}.hero h1{font-size:36px;line-height:1.15;margin:0 0 12px}.hero p{font-size:15px;color:#5b6c66}.hero img{width:100%;background:#fff;border:1px solid #dbe4df;padding:8px}
+.hero{display:grid;grid-template-columns:1fr;gap:28px;align-items:center;padding:30px;border:1px solid #dfe6e2;background:linear-gradient(135deg,#f8faf8,#eef3ef)}.hero h1{font-size:36px;line-height:1.15;margin:0 0 12px}.hero p{font-size:15px;color:#5b6c66}.hero img{width:100%;background:#fff;border:1px solid #dbe4df;padding:8px}
 .pills{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}.pills span{font-size:10px;font-weight:700;border:1px solid #cfdad5;border-radius:999px;padding:5px 9px;background:#fff}
 .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:22px 0 34px}.theme{border:1px solid #dce4e0;background:#fff;padding:16px 14px}.theme em{font-style:normal;font-size:10px;font-weight:800;color:#9b674b}.theme strong{display:block;font-size:15px;margin:7px 0}.theme small{font-size:11px;color:#687972}
 .selected{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.work{border:1px solid #dce4e0;background:#fff;padding:0 16px 16px}.work img{width:calc(100% + 32px);height:170px;object-fit:contain;background:#fbfcfb;margin:0 -16px 14px;border-bottom:1px solid #e1e7e3}.work h2{font-size:18px;margin:0 0 6px}.work p{font-size:12px;color:#687972}.meta{font-size:10px;color:#9b674b;font-weight:800;letter-spacing:.5px}.footerlinks{margin-top:28px;font-size:13px}
 @media(max-width:760px){.hero,.selected{grid-template-columns:1fr}.grid4{grid-template-columns:1fr 1fr}.hero{padding:22px}}
 @media(max-width:520px){.grid4{grid-template-columns:1fr}}
+</style><style id="sober-page-refinement-20261220">
+.brand-hero-visual,.research-hero>div:last-child,.pub-hero>div:last-child,.apps-hero>div:last-child,.hero>div:last-child{background:#fff!important;border:0!important;padding:0!important}
+.brand-hero-visual img,.research-hero img,.pub-hero img,.apps-hero img,.hero img{filter:none!important;border:0!important;padding:0!important;background:#fff!important}
+.project-media{background:#f6f6f6!important}
+.project-card.no-media{padding-top:18px!important}
+.project-card.no-media .project-media{display:none!important}
+.research-feature{display:none!important}
+.ai4s-feature{display:block!important}
+.ai4s-feature>div:first-child{display:none!important}
+.selected-pubs img,.work img{background:#fff!important}
 </style></head>
 <body><main class="wrap">
 <div class="top"><a href="/zh/">← 返回主页</a><div><a href="/zh/research/">研究</a> · <a href="/applications/">机器人与应用</a> · <a href="/publications/">English</a></div></div>
-<section class="hero"><div><div class="meta">代表成果 · 从机器人抓取到 Physical AI</div><h1>用论文和系统证明研究主线</h1><p>代表成果覆盖可靠抓取、灵巧操作、触觉感知、具身学习、人形机器人、医疗机器人和 AI4Science，形成从基础方法到真实系统部署的连续研究链。</p><div class="pills"><span>100+ 论文</span><span>机器人抓取</span><span>触觉感知</span><span>具身智能</span><span>人形机器人</span><span>医疗机器人</span></div></div><div><img src="/images/physical-ai-signature.svg" alt="从人类操作经验到 Physical AI 的成果主线"></div></section>
+<section class="hero"><div><div class="meta">代表成果 · 从机器人抓取到 Physical AI</div><h1>用论文和系统证明研究主线</h1><p>代表成果覆盖可靠抓取、灵巧操作、触觉感知、具身学习、人形机器人、医疗机器人和 AI4Science，形成从基础方法到真实系统部署的连续研究链。</p><div class="pills"><span>100+ 论文</span><span>机器人抓取</span><span>触觉感知</span><span>具身智能</span><span>人形机器人</span><span>医疗机器人</span></div></div></section>
 <div class="grid4">
 <div class="theme"><em>01 · 抓取</em><strong>抓取与动态适应</strong><small>抓取规划、稳定性、任务约束与在线自适应。</small></div>
 <div class="theme"><em>02 · 操作</em><strong>灵巧手与触觉</strong><small>柔顺手、机械智能、触觉感知与接触操作。</small></div>
@@ -22,11 +32,11 @@ body{background:#fbfaf7}.wrap{max-width:1040px;margin:auto;padding:38px 24px 72p
 </div>
 <section class="selected">
 <article class="work"><img src="https://raw.githubusercontent.com/xtli12/RGMP/main/figs/Generalization_grasping.gif" alt="RGMP 人形机器人操作"><div class="meta">AAAI 2026 · EMBODIED LEARNING</div><h2>RGMP</h2><p>利用几何先验与多模态策略学习提升人形机器人操作泛化能力。</p></article>
-<article class="work"><img src="/images/cogito-foundation-model.svg" alt="Cogito 灵巧操作基础模型"><div class="meta">FOUNDATION MODEL · TACTILE</div><h2>Cogito 灵巧操作基础模型</h2><p>通过共享触觉编码器和接触事件对齐人类与机器人经验。</p></article>
+
 <article class="work"><img src="/images/softhand.png" alt="机械超材料柔性手"><div class="meta">SMART MATERIALS AND STRUCTURES 2025</div><h2>机械超材料欠驱动柔性手</h2><p>利用机构形态与柔顺性吸收部分操作复杂度，实现更鲁棒的抓取。</p></article>
 <article class="work"><img src="/images/autonomous-ultrasound.png" alt="自主机器人超声"><div class="meta">IEEE T-ASE 2025</div><h2>自主机器人超声</h2><p>融合图像、位姿与接触力，从专家示教中学习自主扫描技能。</p></article>
 <article class="work"><img src="/images/cfrp-patch-repair-paper-schematic.svg" alt="复合材料机器人检测与修复"><div class="meta">RCIM 2025</div><h2>复合材料检测与原位修复</h2><p>将感知、轨迹规划与缺陷修复整合到真实制造闭环。</p></article>
-<article class="work"><img src="/images/ai4science-robotic-lab.svg" alt="AI4Science 自主机器人实验室"><div class="meta">AI4SCIENCE · DEPLOYMENT</div><h2>自主机器人实验室</h2><p>面向科学实验构建“规划—执行—测量—学习”的自驱动闭环。</p></article>
+
 </section>
 <div class="footerlinks"><a href="/publications/"><strong>完整论文列表 →</strong></a> · <a href="https://scholar.google.com/citations?user=hPQY4voAAAAJ&hl=en" target="_blank" rel="noopener noreferrer"><strong>Google Scholar →</strong></a></div>
 </main></body></html>
