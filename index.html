@@ -53,6 +53,18 @@
 .about-compact{font-size:14px;line-height:1.75}
 @media(max-width:760px){.signature-flow-grid{grid-template-columns:1fr}.signature-arrow{transform:rotate(90deg)}.signature-node{min-height:0}}
 </style>
+
+<style id="homepage-visual-upgrade-20261220">
+.brand-hero{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:center;padding:36px 34px}
+.brand-hero-copy{min-width:0}.brand-hero-visual{background:#fff;border:1px solid #dbe4df;padding:10px}
+.brand-hero-visual img{width:100%;height:auto;display:block}
+.brand-hero-cta{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}.brand-hero-cta a{display:inline-block;padding:8px 11px;border:1px solid #cfdad5;background:#fff;color:#355248;font-size:10px;font-weight:800;text-decoration:none}.brand-hero-cta a.primary{background:#244a3f;color:#fff;border-color:#244a3f}
+.signature-flow{display:none}
+.project-card{transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}.project-card:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(24,60,49,.08);border-color:#c8d8d0}
+.project-card h3{margin-top:10px}.project-index{display:inline-block;margin-right:7px}.project-metric{vertical-align:1px}
+.news-current .news-row:first-child{background:#fafcfb}
+@media(max-width:760px){.brand-hero{grid-template-columns:1fr;padding:24px 20px}.brand-hero-visual{order:-1}.brand-hero h1{font-size:30px}.brand-hero-cta a{font-size:9px}}
+</style>
 </head>
 
 
@@ -133,10 +145,14 @@
     <div class="page-content">
       <div class="wrapper">
         <section class="brand-hero" id="brand-hero-en">
-  <div class="brand-kicker">Robotics · Embodied AI · Physical Intelligence</div>
-  <h1>Building robots that can manipulate the real world with human-level dexterity.</h1>
-  <p>My work connects reliable grasping, dexterous manipulation, embodied learning and real-world deployment — from robotic hands and tactile sensing to humanoids, healthcare robotics and AI4Science.</p>
-  <div class="brand-keywords"><span>Robotic Grasping</span><span>Dexterous Manipulation</span><span>Embodied AI</span><span>Physical AI</span></div>
+  <div class="brand-hero-copy">
+    <div class="brand-kicker">Robotics · Embodied AI · Physical Intelligence</div>
+    <h1>Building robots that can manipulate the real world with human-level dexterity.</h1>
+    <p>My work connects reliable grasping, dexterous manipulation, embodied learning and real-world deployment — from robotic hands and tactile sensing to humanoids, healthcare robotics and AI4Science.</p>
+    <div class="brand-keywords"><span>Robotic Grasping</span><span>Dexterous Manipulation</span><span>Embodied AI</span><span>Physical AI</span></div>
+    <div class="brand-hero-cta"><a class="primary" href="/research/">Explore Research</a><a href="/applications/">Robots & Applications</a><a href="#news">Latest News</a></div>
+  </div>
+  <div class="brand-hero-visual"><img src="/images/physical-ai-signature.svg" alt="Human experience to Physical AI research pathway"></div>
 </section>
 <div class="highlight-strip" aria-label="Research highlights">
   <div class="highlight-item"><span class="highlight-number">100+</span><span class="highlight-label">Papers</span></div>
@@ -243,7 +259,7 @@
 }
 </style>
 <div class="academic-tools" id="news-filter" aria-label="News filter"><button type="button" data-news="all" aria-pressed="true">All</button><button type="button" data-news="paper" aria-pressed="false">Papers</button><button type="button" data-news="talk" aria-pressed="false">Talks</button><button type="button" data-news="product" aria-pressed="false">Products</button><button type="button" data-news="award" aria-pressed="false">Awards</button><button type="button" data-news="application" aria-pressed="false">Applications</button><button type="button" data-news="media" aria-pressed="false">Media</button></div><div class="news-current">
-<div class="news-row"><div class="news-text"><span class="news-date">2026-12-18<span class="news-tag talk">UPCOMING TALK</span></span><strong>CCF Technology Frontier #190: “One Pair of Hands for Every Industry.”</strong> I will give a talk in Wuhan on <em>Tactile Perception: A Foundation and Development Path for Embodied Intelligence</em>, discussing tactile sensing, physical-interaction data and their role in embodied intelligence and Physical AI. <a href="https://www.ccf.org.cn/Focus/2026-12-11/956918.shtml" target="_blank" rel="noopener noreferrer">CCF event page</a>.</div>
+<div class="news-row"><div class="news-text"><span class="news-date">2026-12-18<span class="news-tag talk">TALK</span></span><strong>CCF Technology Frontier #190: “One Pair of Hands for Every Industry.”</strong> I gave a talk in Wuhan on <em>Tactile Perception: A Foundation and Development Path for Embodied Intelligence</em>, discussing tactile sensing, physical-interaction data and their role in embodied intelligence and Physical AI. <a href="https://www.ccf.org.cn/Focus/2026-12-11/956918.shtml" target="_blank" rel="noopener noreferrer">CCF event page</a>.</div>
   <a class="news-image" href="https://www.ccf.org.cn/Focus/2026-12-11/956918.shtml" target="_blank" rel="noopener noreferrer" aria-label="Open CCF Technology Frontier event page"><img class="news-thumb contain" src="/images/handx-tactile-demo.svg" loading="lazy" alt="Tactile perception and embodied intelligence"></a>
 </div>
 <div class="news-row"><div class="news-text"><span class="news-date">2026-11-24<span class="news-tag application">APPLICATION</span></span><strong>HandX industrial data collection was featured by Changjiang Daily.</strong> The report described 1,000 pairs of HandX gloves being used by frontline industrial workers to collect hand-operation force and motion data as of 20 November. It also highlighted HandX becoming a supplier to Kautex and Haier putting glove procurement on its agenda. <a href="https://news.cjn.cn/whpd/yw_19947/202611/t5362186.htm" target="_blank" rel="noopener noreferrer">Changjiang Daily report</a>.</div>
