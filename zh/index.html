@@ -53,6 +53,18 @@
 .about-compact{font-size:14px;line-height:1.75}
 @media(max-width:760px){.signature-flow-grid{grid-template-columns:1fr}.signature-arrow{transform:rotate(90deg)}.signature-node{min-height:0}}
 </style>
+
+<style id="homepage-visual-upgrade-20261220">
+.brand-hero{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:center;padding:36px 34px}
+.brand-hero-copy{min-width:0}.brand-hero-visual{background:#fff;border:1px solid #dbe4df;padding:10px}
+.brand-hero-visual img{width:100%;height:auto;display:block}
+.brand-hero-cta{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}.brand-hero-cta a{display:inline-block;padding:8px 11px;border:1px solid #cfdad5;background:#fff;color:#355248;font-size:10px;font-weight:800;text-decoration:none}.brand-hero-cta a.primary{background:#244a3f;color:#fff;border-color:#244a3f}
+.signature-flow{display:none}
+.project-card{transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}.project-card:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(24,60,49,.08);border-color:#c8d8d0}
+.project-card h3{margin-top:10px}.project-index{display:inline-block;margin-right:7px}.project-metric{vertical-align:1px}
+.news-current .news-row:first-child{background:#fafcfb}
+@media(max-width:760px){.brand-hero{grid-template-columns:1fr;padding:24px 20px}.brand-hero-visual{order:-1}.brand-hero h1{font-size:30px}.brand-hero-cta a{font-size:9px}}
+</style>
 </head>
 
 
@@ -133,10 +145,14 @@
     <div class="page-content">
       <div class="wrapper">
         <section class="brand-hero" id="brand-hero-zh">
-  <div class="brand-kicker">机器人 · 具身智能 · 物理智能</div>
-  <h1>让机器人以接近人类的灵巧能力，真正操作现实世界。</h1>
-  <p>我的研究连接可靠抓取、灵巧操作、具身学习与真实部署，从灵巧手、触觉感知延伸到人形机器人、医疗机器人与 AI4Science。</p>
-  <div class="brand-keywords"><span>机器人抓取</span><span>灵巧操作</span><span>具身智能</span><span>物理 AI</span></div>
+  <div class="brand-hero-copy">
+    <div class="brand-kicker">机器人 · 具身智能 · 物理智能</div>
+    <h1>让机器人以接近人类的灵巧能力，真正操作现实世界。</h1>
+    <p>我的研究连接可靠抓取、灵巧操作、具身学习与真实部署，从灵巧手、触觉感知延伸到人形机器人、医疗机器人与 AI4Science。</p>
+    <div class="brand-keywords"><span>机器人抓取</span><span>灵巧操作</span><span>具身智能</span><span>物理 AI</span></div>
+    <div class="brand-hero-cta"><a class="primary" href="/zh/research/">查看研究</a><a href="/applications/">机器人与应用</a><a href="#news">最新动态</a></div>
+  </div>
+  <div class="brand-hero-visual"><img src="/images/physical-ai-signature.svg" alt="从人类操作经验到物理 AI 的研究主线"></div>
 </section>
 <div class="highlight-strip" aria-label="研究亮点">
   <div class="highlight-item"><span class="highlight-number">100+</span><span class="highlight-label">论文</span></div>
@@ -249,7 +265,7 @@
 }
 </style>
 <div class="academic-tools" id="news-filter" aria-label="News filter"><button type="button" data-news="all" aria-pressed="true">全部</button><button type="button" data-news="paper" aria-pressed="false">论文</button><button type="button" data-news="talk" aria-pressed="false">报告</button><button type="button" data-news="product" aria-pressed="false">产品</button><button type="button" data-news="award" aria-pressed="false">获奖</button><button type="button" data-news="application" aria-pressed="false">应用</button><button type="button" data-news="media" aria-pressed="false">媒体</button></div><div class="news-current">
-<div class="news-row"><div class="news-text"><span class="news-date">2026-12-18<span class="news-tag talk">即将报告</span></span><strong>CCF 技术前线第190期“千行百业一双手”。</strong> 将在武汉作题为<strong>《触觉感知：具身智能的底层基石与发展路径》</strong>的报告，围绕触觉感知、物理交互数据及其对具身智能与 Physical AI 的价值展开讨论。 <a href="https://www.ccf.org.cn/Focus/2026-12-11/956918.shtml" target="_blank" rel="noopener noreferrer">CCF 官方议程</a>。</div>
+<div class="news-row"><div class="news-text"><span class="news-date">2026-12-18<span class="news-tag talk">报告</span></span><strong>CCF 技术前线第190期“千行百业一双手”。</strong> 在武汉作题为<strong>《触觉感知：具身智能的底层基石与发展路径》</strong>的报告，围绕触觉感知、物理交互数据及其对具身智能与 Physical AI 的价值展开讨论。 <a href="https://www.ccf.org.cn/Focus/2026-12-11/956918.shtml" target="_blank" rel="noopener noreferrer">CCF 官方议程</a>。</div>
   <a class="news-image" href="https://www.ccf.org.cn/Focus/2026-12-11/956918.shtml" target="_blank" rel="noopener noreferrer" aria-label="打开 CCF 技术前线活动页面"><img class="news-thumb contain" src="/images/handx-tactile-demo.svg" loading="lazy" alt="触觉感知与具身智能"></a>
 </div>
 <div class="news-row"><div class="news-text"><span class="news-date">2026-11-24<span class="news-tag application">应用</span></span><strong>《长江日报》报道 HandX 产业操作数据采集进展。</strong>截至 11 月 20 日，约 1000 双 HandX 触觉手套已由一线产业工人用于采集手部操作力与动作数据；报道同时介绍了 HandX 成为考泰斯供应商，以及海尔将触觉手套采购纳入计划等进展。<a href="https://news.cjn.cn/whpd/yw_19947/202611/t5362186.htm" target="_blank" rel="noopener noreferrer">查看报道</a>。</div>
